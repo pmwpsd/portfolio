@@ -117,28 +117,6 @@ for (const lang of languages) {
     let body;
     if (route.project) {
       const p = route.project;
-      const source = p.sourceLink;
-      const sourceLink = source ? '<a class="button secondary" href="' + esc(source.url) + '">' + tr(source.label) + ' ' + arrow + '</a>' : '';
-      const instagramUrl = source?.instagramPreview ? new URL(source.url) : null;
-      if (instagramUrl && (instagramUrl.origin !== 'https://www.instagram.com' || !/^\/[\w.]+\/$/.test(instagramUrl.pathname))) {
-        throw new Error('Invalid Instagram profile URL');
-      }
-      const instagramImages = (source?.instagramPreview || []).map(src => {
-        const item = p.gallery?.find(entry => entry.src === src);
-        if (!item) throw new Error('Instagram preview image missing from gallery: ' + src);
-        return image(item.src, item.alt);
-      }).join('');
-      const instagram = instagramUrl ? `<section class="instagram-preview" aria-labelledby="instagram-heading">
-        <h2 id="instagram-heading">Instagram · ${esc('@' + instagramUrl.pathname.split('/')[1])}</h2>
-        <div class="external-video" data-source="${esc(new URL('embed/', instagramUrl).href)}" data-provider="Instagram" data-title="Instagram ${esc('@' + instagramUrl.pathname.split('/')[1])}">
-          <p class="instagram-selection">${t.instagramSelection}</p>
-          <div class="instagram-grid">${instagramImages}</div>
-          <p class="video-notice">${t.instagramNotice} <a href="${href(urlFor(lang, 'datenschutz/'))}">${t.privacy}</a></p>
-          <div class="actions"><button type="button" class="button secondary video-play">${t.instagramLoad}</button>
-          <button type="button" class="button secondary video-stop" hidden>${t.instagramClose}</button>
-          ${sourceLink}</div>
-        </div>
-      </section>` : '';
       const coverInGallery = p.gallery?.some(item => item.src === p.cover);
       const showCover = p.cover && p.cover !== p.video?.poster && !coverInGallery;
       const showPhone = !p.cover && p.categories.includes('app') && !p.gallery?.some(item => item.src === p.screenshot);
@@ -169,14 +147,13 @@ for (const lang of languages) {
           ${p.models?.length ? designFigures(p.models, 'model', 'h3') : ''}
           ${p.personas?.length ? `<h3 class="model-subtitle">${t.personas}</h3>${designFigures(p.personas, 'persona', 'h4')}` : ''}
         </section>` : ''}
-        ${instagram}
         ${p.gallery?.length ? '<div class="gallery">' + p.gallery.map(item => {
           const picture = image(item.src, item.alt);
           const media = item.fullSize ? '<a class="gallery-full-size" href="' + href(item.src) + '">' +
             picture + '<span>' + t.openModel + ' ' + arrow + '</span></a>' : picture;
           return '<figure>' + media + (item.caption ? '<figcaption>' + tr(item.caption) + '</figcaption>' : '') + '</figure>';
         }).join('') + '</div>' : ''}
-        ${instagram ? '' : sourceLink}
+        ${p.sourceLink ? '<a class="button secondary" href="' + esc(p.sourceLink.url) + '">' + tr(p.sourceLink.label) + ' ' + arrow + '</a>' : ''}
       </article>`;
     } else if (route.legal) {
       const isPrivacy = route.legal === 'privacy';

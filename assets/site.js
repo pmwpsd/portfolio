@@ -32,7 +32,7 @@ document.querySelectorAll('.external-video').forEach(player => {
   let frame;
   play.addEventListener('click', () => {
     frame = document.createElement('iframe');
-    frame.title = player.dataset.title || player.dataset.provider;
+    frame.title = player.dataset.provider;
     frame.src = player.dataset.source;
     frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
     frame.allowFullscreen = true;
