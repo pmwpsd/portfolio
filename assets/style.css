@@ -22,9 +22,9 @@ img,video{display:block;width:100%;height:auto}
 .languages{justify-self:end;gap:8px;font:12px var(--mono)}
 .languages [aria-current]{color:var(--accent)}
 .language-divider{color:#767a70}
-.hero{min-height:clamp(530px,47vw,705px);position:relative;display:grid;align-items:center;isolation:isolate;overflow:hidden;background:#0d0d0e}
-.hero-art{position:absolute;z-index:-2;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 48%;transform:scale(1.16);opacity:.43}
-.hero::before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(ellipse at 29% 56%,#141415a8 0%,#14141565 34%,transparent 73%),linear-gradient(0deg,var(--bg),transparent 25%);pointer-events:none}
+.hero{min-height:clamp(530px,47vw,705px);position:relative;display:grid;align-items:center;isolation:isolate}
+.hero-art{position:absolute;z-index:-2;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 48%;opacity:.54}
+.hero::before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,#141415f5 0%,#141415bd 43%,#14141520 100%),linear-gradient(0deg,var(--bg),transparent 34%);pointer-events:none}
 .hero-content{position:relative;z-index:1;padding:58px 0 64px}
 .kicker{margin:0 0 13px;color:var(--accent);font:500 12px/1.4 var(--mono);letter-spacing:.13em;text-transform:uppercase}
 .location{margin-bottom:13px;color:var(--muted)}
@@ -165,9 +165,9 @@ h2{font-size:clamp(38px,4.7vw,68px);font-weight:600;margin-bottom:22px}
   .frame{width:calc(100% - 36px)}
   .site-header{height:65px;grid-template-columns:auto 1fr auto;gap:14px}
   .site-header nav{justify-content:center;gap:clamp(8px,3vw,18px);font-size:12px}
-  .hero{min-height:auto;display:block}
-  .hero-art{object-position:center;transform:scale(1.1);opacity:.33}
-  .hero::before{background:radial-gradient(ellipse at 37% 50%,#141415a8,transparent 95%),linear-gradient(0deg,var(--bg),transparent 36%)}
+  .hero{min-height:auto;display:block;overflow:hidden}
+  .hero-art{object-position:center;opacity:.36}
+  .hero::before{background:linear-gradient(90deg,#141415b8,#14141555),linear-gradient(0deg,var(--bg),transparent 72%)}
   .hero-content{padding:66px 0 45px}
   .hero h1{margin-bottom:22px}
   .hero h1 .hero-name{margin-bottom:18px}
