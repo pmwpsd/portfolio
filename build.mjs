@@ -167,9 +167,9 @@ for (const lang of languages) {
       </article>`;
     } else {
       body = `
-      <section class="frame hero" aria-labelledby="hero-title">
+      <section class="hero" aria-labelledby="hero-title">
         <img class="hero-art" src="${a}hero-graphic-motion.webp" alt="" fetchpriority="high" decoding="async">
-        <div class="hero-content">
+        <div class="frame hero-content">
           <p class="kicker location">${lang === 'de' ? 'Großraum Stuttgart' : 'Stuttgart region'}</p>
           <h1 id="hero-title">
             <span class="hero-name">${esc(profile.name)}</span>
