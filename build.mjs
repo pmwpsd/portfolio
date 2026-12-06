@@ -191,7 +191,9 @@ for (const lang of languages) {
             <div class="filter-options">${categories.map(([key,label]) => '<button type="button" data-filter="' + key + '" aria-pressed="' + (key === 'all') + '">' + label + '</button>').join('')}</div>
           </details>
         </div>
-      </div><div class="projects" id="project-grid">${projects.map(p => card(p)).join('')}</div><p class="sr-only" role="status" id="filter-status" data-empty="${t.noProjects}"></p></section>
+      </div><div class="projects" id="project-grid">${projects.map(p => card(p)).join('')}</div><p class="sr-only" role="status" id="filter-status" data-empty="${t.noProjects}"></p>
+        <p class="work-note">${t.performanceNote} <a href="#contact">${t.performanceAction} ${arrow}</a></p>
+      </section>
       <section class="frame section about" id="about"><div><p class="kicker">${t.about}</p><h2>${t.aboutTitle}</h2><p>${t.bio}</p><p>${t.philosophy}</p></div>
         ${profile.portrait ? '<figure class="about-portrait">' + image(profile.portrait, (lang === 'de' ? 'Porträt von ' : 'Portrait of ') + profile.name) + '</figure>' : ''}
         <ol class="timeline">${t.timeline.map(([date, item]) => '<li><span>' + date + '</span>' + item + '</li>').join('')}</ol>
