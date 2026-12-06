@@ -78,7 +78,7 @@ for (const lang of languages) {
           <div class="project-info"><div><p class="project-tags">${esc(tags(p))}</p><h3>${titleOf(p)}</h3></div><span class="project-arrow" aria-hidden="true">↗</span></div>
         </a>
       </article>`;
-    function video(v) {
+    function video(v, { showNotice = true } = {}) {
       if (!v) return '';
       if (v.type === 'linkedin') {
         const url = new URL(v.src);
@@ -99,7 +99,7 @@ for (const lang of languages) {
       const original = youtube ? 'https://www.youtube.com/watch?v=' + v.id : 'https://vimeo.com/' + v.id;
       return `<div class="external-video${v.format === 'portrait' ? ' portrait-video' : ''}" data-source="${esc(source)}" data-provider="${provider}">
         <div class="video-controls">
-        <p class="video-notice">${t.mediaNote} <a href="${href(urlFor(lang, 'datenschutz/'))}">${t.privacy}</a></p>
+        ${showNotice ? `<p class="video-notice">${t.mediaNote} <a href="${href(urlFor(lang, 'datenschutz/'))}">${t.privacy}</a></p>` : ''}
         <button type="button" class="button secondary video-stop" hidden>${t.stop}</button>
         <a class="video-original" href="${esc(original)}">${t.watchOriginal} · ${provider} ${arrow}</a></div>
         <button type="button" class="video-play" aria-label="${t.playExternal} · ${provider}">
@@ -182,7 +182,7 @@ for (const lang of languages) {
           </div>
         </div>
       </section>
-      ${profile.showreel ? '<section class="frame section" id="showreel"><h2>' + t.showreel + '</h2>' + video(profile.showreel) + '</section>' : ''}
+      ${profile.showreel ? '<section class="frame section" id="showreel"><h2>' + t.showreel + '</h2>' + video(profile.showreel, { showNotice: false }) + '</section>' : ''}
       <section class="frame section work" id="work"><div class="section-top"><h2>${t.work}<span>.</span></h2>
         <div class="filters" hidden>
           <div class="filter-buttons" role="group" aria-label="${t.categoryFilter}">${categories.map(([key,label]) => '<button type="button" data-filter="' + key + '" aria-pressed="' + (key === 'all') + '">' + label + '</button>').join('')}</div>
