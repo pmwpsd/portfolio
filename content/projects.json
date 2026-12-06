@@ -55,7 +55,11 @@
     ],
     "sourceLink": {
       "url": "https://www.instagram.com/pmw_psd/",
-      "instagramPreview": true,
+      "instagramPreview": [
+        "assets/photoshop-fantasy.webp",
+        "assets/photoshop-treehouse.webp",
+        "assets/photoshop-forest-cat.webp"
+      ],
       "label": {
         "de": "@pmw_psd auf Instagram ansehen",
         "en": "See @pmw_psd on Instagram"
