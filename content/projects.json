@@ -3,7 +3,8 @@
     "slug": "thieme-showreel",
     "title": "Thieme Showreel",
     "categories": [
-      "motion"
+      "motion",
+      "learning"
     ],
     "cover": "assets/thieme-showreel.webp",
     "order": 10,
