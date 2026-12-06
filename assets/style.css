@@ -176,7 +176,7 @@ h2{font-size:clamp(38px,4.7vw,68px);font-weight:600;margin-bottom:22px}
   .section{padding-block:43px}
   .projects,.work .projects,.about,.skills,.gallery{grid-template-columns:1fr}
   .about:has(.about-portrait){grid-template-columns:1fr;gap:22px}
-  .about-portrait{width:min(80%,320px);justify-self:start}
+  .about-portrait{width:min(80%,320px);justify-self:center}
   .about:has(.about-portrait) .timeline{grid-template-columns:1fr;gap:0}
   .work .project:nth-child(even){margin-top:0}
   .section-top{margin-bottom:18px}
