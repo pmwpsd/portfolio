@@ -117,6 +117,21 @@ for (const lang of languages) {
     let body;
     if (route.project) {
       const p = route.project;
+      const source = p.sourceLink;
+      const sourceLink = source ? '<a class="button secondary" href="' + esc(source.url) + '">' + tr(source.label) + ' ' + arrow + '</a>' : '';
+      const instagramUrl = source?.instagramPreview ? new URL(source.url) : null;
+      if (instagramUrl && (instagramUrl.origin !== 'https://www.instagram.com' || !/^\/[\w.]+\/$/.test(instagramUrl.pathname))) {
+        throw new Error('Invalid Instagram profile URL');
+      }
+      const instagram = instagramUrl ? `<section class="instagram-preview" aria-labelledby="instagram-heading">
+        <h2 id="instagram-heading">Instagram · ${esc('@' + instagramUrl.pathname.split('/')[1])}</h2>
+        <div class="external-video" data-source="${esc(new URL('embed/', instagramUrl).href)}" data-provider="Instagram" data-title="Instagram ${esc('@' + instagramUrl.pathname.split('/')[1])}">
+          <p class="video-notice">${t.instagramNotice} <a href="${href(urlFor(lang, 'datenschutz/'))}">${t.privacy}</a></p>
+          <div class="actions"><button type="button" class="button secondary video-play">${t.instagramLoad}</button>
+          <button type="button" class="button secondary video-stop" hidden>${t.instagramClose}</button>
+          ${sourceLink}</div>
+        </div>
+      </section>` : '';
       const coverInGallery = p.gallery?.some(item => item.src === p.cover);
       const showCover = p.cover && p.cover !== p.video?.poster && !coverInGallery;
       const showPhone = !p.cover && p.categories.includes('app') && !p.gallery?.some(item => item.src === p.screenshot);
@@ -153,7 +168,7 @@ for (const lang of languages) {
             picture + '<span>' + t.openModel + ' ' + arrow + '</span></a>' : picture;
           return '<figure>' + media + (item.caption ? '<figcaption>' + tr(item.caption) + '</figcaption>' : '') + '</figure>';
         }).join('') + '</div>' : ''}
-        ${p.sourceLink ? '<a class="button secondary" href="' + esc(p.sourceLink.url) + '">' + tr(p.sourceLink.label) + ' ' + arrow + '</a>' : ''}
+        ${instagram || sourceLink}
       </article>`;
     } else if (route.legal) {
       const isPrivacy = route.legal === 'privacy';

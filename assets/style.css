@@ -188,3 +188,8 @@ h2{font-size:clamp(38px,4.7vw,68px);font-weight:600;margin-bottom:22px}
 
 
 .email-reveal{min-height:44px;padding:8px 14px;border:1px solid currentColor;border-radius:8px;background:transparent;color:var(--accent);font:inherit;font-weight:800;cursor:pointer}
+
+.detail .instagram-preview{max-width:540px}
+.instagram-preview .external-video{padding:18px;border:1px solid var(--line)}
+.instagram-preview .video-play{display:inline-flex;width:auto;aspect-ratio:auto;padding:10px 15px;background:var(--bg);border:1px solid var(--line)}
+.instagram-preview iframe{margin-top:16px;height:520px;aspect-ratio:auto;background:white}
