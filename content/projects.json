@@ -1,0 +1,879 @@
+[
+  {
+    "slug": "thieme-showreel",
+    "title": "Thieme Showreel",
+    "categories": [
+      "motion"
+    ],
+    "cover": "assets/thieme-showreel.webp",
+    "order": 10,
+    "visible": true,
+    "placeholder": false,
+    "description": {
+      "de": "Eine Auswahl meiner Videoprojekte bei Thieme, darunter Beiträge für CNE.kompakt, Aufklärungsfilme zu Compliance und Prometheus-Lernvideos.",
+      "en": "Selected video projects from my time at Thieme, including clips for CNE.kompakt, compliance explainers and Prometheus learning videos."
+    },
+    "video": {
+      "type": "youtube",
+      "id": "5hpDn0Fp29E",
+      "poster": "assets/thieme-showreel.webp"
+    },
+    "role": {
+      "de": "Mediendesign für Videoprojekte im Verlag",
+      "en": "Media design for video projects at the publishing house"
+    }
+  },
+  {
+    "slug": "photoshop-bildkompositionen",
+    "title": {
+      "de": "Photoshop-Bildkompositionen",
+      "en": "Photoshop Compositing"
+    },
+    "categories": [
+      "graphic",
+      "digital"
+    ],
+    "cover": "assets/photoshop-fantasy.webp",
+    "coverAlt": {
+      "de": "Eine Fantasy-Figur im Profil vor einem Gewitterhimmel mit hellem Effekt in der Hand.",
+      "en": "A fantasy character in profile against a stormy sky with a bright effect in her hand."
+    },
+    "order": 25,
+    "visible": true,
+    "placeholder": false,
+    "description": {
+      "de": "Eine Auswahl meiner Bildkompositionen für @pmw_psd. Alle gezeigten Arbeiten sind ausschließlich in Adobe Photoshop und ohne KI entstanden.",
+      "en": "Selected photo composites from my @pmw_psd account. I created all the work shown here exclusively in Adobe Photoshop, without AI."
+    },
+    "approach": {
+      "de": "Die fertigen Motive stehen neben ausgewählten Arbeitsständen. Konturen und Freisteller machen sichtbar, aus welchen Elementen die Szenen aufgebaut sind. Die fertigen Bilder zeigen, wie Licht und Farbe diese Elemente zusammenführen.",
+      "en": "The finished pieces appear alongside selected work in progress. Outlines and cutouts show which elements make up each scene. The final images show how light and colour bring those elements together."
+    },
+    "software": [
+      "Adobe Photoshop"
+    ],
+    "sourceLink": {
+      "url": "https://www.instagram.com/pmw_psd/?hl=de",
+      "label": {
+        "de": "@pmw_psd auf Instagram ansehen",
+        "en": "See @pmw_psd on Instagram"
+      }
+    },
+    "gallery": [
+      {
+        "src": "assets/photoshop-treehouse.webp",
+        "alt": {
+          "de": "Ein Baumhaus unter Sternen leuchtet violett, im Vordergrund steht eine Person mit Laterne.",
+          "en": "A treehouse glows purple under a starry sky, with a figure holding a lantern in the foreground."
+        },
+        "caption": {
+          "de": "Baumhaus bei Nacht",
+          "en": "Treehouse at night"
+        }
+      },
+      {
+        "src": "assets/photoshop-treehouse-breakdown.webp",
+        "alt": {
+          "de": "Weiße Konturen markieren die Bildelemente der Baumhaus-Szene.",
+          "en": "White outlines mark the elements of the treehouse scene."
+        },
+        "caption": {
+          "de": "Baumhaus · Bildaufbau",
+          "en": "Treehouse · composition breakdown"
+        }
+      },
+      {
+        "src": "assets/photoshop-forest-cat.webp",
+        "alt": {
+          "de": "Eine schlafende rot-weiße Katze liegt im warmen Gegenlicht zwischen Baumstämmen.",
+          "en": "A sleeping ginger-and-white cat lies between tree trunks in warm backlight."
+        },
+        "caption": {
+          "de": "Katze im Wald",
+          "en": "Cat in the forest"
+        }
+      },
+      {
+        "src": "assets/photoshop-forest-cat-breakdown.webp",
+        "alt": {
+          "de": "Weiße Konturen zeigen, wie Katze und Waldboden in der Montage zusammengesetzt sind.",
+          "en": "White outlines show how the cat and forest floor are combined in the composite."
+        },
+        "caption": {
+          "de": "Katze im Wald · Bildaufbau",
+          "en": "Cat in the forest · composition breakdown"
+        }
+      },
+      {
+        "src": "assets/photoshop-fantasy.webp",
+        "alt": {
+          "de": "Eine Fantasy-Figur im Profil vor einem Gewitterhimmel mit hellem Effekt in der Hand.",
+          "en": "A fantasy character in profile against a stormy sky with a bright effect in her hand."
+        },
+        "caption": {
+          "de": "Fantasy-Szene",
+          "en": "Fantasy scene"
+        }
+      },
+      {
+        "src": "assets/photoshop-fantasy-cutout.webp",
+        "alt": {
+          "de": "Freigestellte Fantasy-Figur im Profil auf grauem Hintergrund.",
+          "en": "A cutout of the fantasy character in profile against a grey background."
+        },
+        "caption": {
+          "de": "Fantasy-Szene · Freisteller",
+          "en": "Fantasy scene · cutout"
+        }
+      },
+      {
+        "src": "assets/photoshop-fantasy-breakdown.webp",
+        "alt": {
+          "de": "Zwei Arbeitsstände der Fantasy-Figur nebeneinander auf grauem Hintergrund.",
+          "en": "Two stages of the fantasy character side by side against a grey background."
+        },
+        "caption": {
+          "de": "Fantasy-Szene · Figurenaufbau",
+          "en": "Fantasy scene · character breakdown"
+        }
+      }
+    ],
+    "role": {
+      "de": "Bildkomposition und Retusche in Photoshop",
+      "en": "Photo compositing and retouching in Photoshop"
+    }
+  },
+  {
+    "slug": "lumivelo",
+    "title": "Lumivelo",
+    "categories": [
+      "app"
+    ],
+    "order": 30,
+    "visible": true,
+    "placeholder": false,
+    "description": {
+      "de": "Lumivelo ist meine Android-App für interaktive, leuchtende Farbwelten. Ich habe sie vollständig mit Unterstützung von Codex von OpenAI programmiert und bei Google Play veröffentlicht.",
+      "en": "Lumivelo is my Android app for interactive, luminous colour scenes. I programmed it entirely with the help of OpenAI Codex and released it on Google Play."
+    },
+    "year": "",
+    "client": "",
+    "role": {
+      "de": "App-Gestaltung und Entwicklung mit Codex",
+      "en": "App design and development with Codex"
+    },
+    "brief": "",
+    "approach": {
+      "de": "Leuchtende, fließende Formen stehen im Mittelpunkt. Die Screenshots zeigen zwei Farbwelten: eine warme in Rot, Orange und Gelb und eine kühle in Blau und Türkis. Die Bedienelemente sitzen am oberen Rand, damit die Animation den größten Teil des Displays einnimmt.",
+      "en": "Luminous, flowing shapes fill the screen. The screenshots show two colour palettes, one in warm reds, oranges and yellows and one in cool blues and turquoise. Controls sit along the top edge, leaving most of the display for the animation."
+    },
+    "process": "",
+    "outcome": "",
+    "software": [
+      "OpenAI Codex"
+    ],
+    "gallery": [
+      {
+        "src": "assets/lumivelo-warm.webp",
+        "alt": {
+          "de": "App-Ansicht mit leuchtenden rot-orangen und gelben Formen.",
+          "en": "App screen with luminous red, orange and yellow shapes."
+        },
+        "caption": {
+          "de": "Warme Farbpalette",
+          "en": "Warm colour palette"
+        }
+      },
+      {
+        "src": "assets/lumivelo-cool.webp",
+        "alt": {
+          "de": "App-Ansicht mit leuchtenden blau-türkisen Formen.",
+          "en": "App screen with luminous blue and turquoise shapes."
+        },
+        "caption": {
+          "de": "Kühle Farbpalette",
+          "en": "Cool colour palette"
+        }
+      },
+      {
+        "src": "assets/lumivelo-icon.webp",
+        "alt": {
+          "de": "Leuchtendes L auf dunklem Hintergrund.",
+          "en": "A luminous L on a dark background."
+        },
+        "caption": {
+          "de": "App-Icon",
+          "en": "App icon"
+        }
+      }
+    ],
+    "video": null,
+    "preview": "",
+    "cover": "assets/lumivelo-cover.webp",
+    "coverAlt": {
+      "de": "Lumivelo-Schriftzug zwischen leuchtenden Farbflächen.",
+      "en": "Lumivelo wordmark surrounded by luminous shapes."
+    }
+  },
+  {
+    "slug": "who-else",
+    "title": "Who Else?",
+    "categories": [
+      "app"
+    ],
+    "order": 40,
+    "visible": true,
+    "placeholder": false,
+    "description": {
+      "de": "Who Else? ist meine zweite App. Sie stellt Ja/Nein-Fragen zu kleinen Alltagsgewohnheiten und zeigt nach der Abstimmung, wie die Stimmen verteilt sind. Die Abstimmungsergebnisse sind direkt mit einer Datenbank verknüpft. Ich habe die App vollständig mit Unterstützung von OpenAI Codex programmiert.",
+      "en": "Who Else? is my second app. It asks yes-or-no questions about everyday habits and shows the split of votes after you answer. The voting results are linked directly to a database. I programmed the app entirely with the help of OpenAI Codex."
+    },
+    "year": "",
+    "client": "",
+    "role": {
+      "de": "App-Gestaltung und Entwicklung mit Codex",
+      "en": "App design and development with Codex"
+    },
+    "brief": "",
+    "approach": {
+      "de": "Eine große Karte stellt die Frage in den Mittelpunkt. Farbige Buttons machen die beiden Antworten auf einen Blick unterscheidbar. Die Ergebnisansicht hebt die eigene Auswahl hervor und zeigt den Stimmenanteil beider Antworten.",
+      "en": "A large card puts the question front and centre. Colour-coded buttons make the two answers easy to distinguish. The results screen highlights your choice and shows the share of votes for each answer."
+    },
+    "process": "",
+    "outcome": "",
+    "software": [
+      "OpenAI Codex"
+    ],
+    "gallery": [
+      {
+        "src": "assets/who-else-question.webp",
+        "alt": {
+          "de": "Tagesfrage zum Mitlesen von Haltestellennamen mit Ja- und Nein-Button.",
+          "en": "Question of the day about following bus stop names, with Yes and No buttons."
+        },
+        "caption": {
+          "de": "Frage des Tages",
+          "en": "Question of the day"
+        }
+      },
+      {
+        "src": "assets/who-else-result.webp",
+        "alt": {
+          "de": "Ergebnisansicht mit hervorgehobener Antwort und Stimmenanteilen.",
+          "en": "Results screen with the chosen answer highlighted and vote percentages."
+        },
+        "caption": {
+          "de": "Ergebnis nach der Abstimmung",
+          "en": "Results after voting"
+        }
+      },
+      {
+        "src": "assets/who-else-icon.webp",
+        "alt": {
+          "de": "Stilisiertes Gesicht mit grünem und rosafarbenem Auge.",
+          "en": "Stylised face with a green eye and a pink eye."
+        },
+        "caption": {
+          "de": "App-Icon",
+          "en": "App icon"
+        }
+      }
+    ],
+    "video": null,
+    "preview": "",
+    "cover": "assets/who-else-cover.webp",
+    "coverAlt": {
+      "de": "Who Else? Vorschaubanner mit einer Beispielfrage und zwei Antwortbuttons.",
+      "en": "Who Else? banner showing a sample question and two answer buttons."
+    }
+  },
+  {
+    "slug": "papergo",
+    "title": "PaperGo",
+    "categories": [
+      "app"
+    ],
+    "order": 12,
+    "visible": true,
+    "placeholder": false,
+    "description": {
+      "de": "PaperGo ist ein Design-Thinking-Projekt für ein App-Konzept, das bei der Orientierung rund um Anträge und finanzielle Unterstützung helfen soll.",
+      "en": "PaperGo is a design thinking project exploring an app that helps people navigate applications and financial support."
+    },
+    "approach": {
+      "de": "Der Entwurf zeigt drei Ebenen: einen Einstieg über Suche und Themen, eine Übersicht finanzieller Hilfen und eine Detailansicht am Beispiel BAföG. Dort strukturieren Leitfragen und eine beispielhafte Checkliste den Inhalt.",
+      "en": "The mockups show three levels: a starting point with search and topics, an overview of financial support, and a detail screen using BAföG as an example. Guiding questions and a sample checklist structure the content."
+    },
+    "screenshot": "assets/papergo-start.webp",
+    "screenshotAlt": {
+      "de": "PaperGo-Startansicht mit Suche und Einstiegen zu Anträgen, Kategorien und Kalender.",
+      "en": "PaperGo home screen with search and shortcuts to applications, categories and the calendar."
+    },
+    "gallery": [
+      {
+        "src": "assets/papergo-start.webp",
+        "alt": {
+          "de": "Suchfeld und drei Themen-Einstiege auf türkisem Hintergrund.",
+          "en": "Search field and three shortcuts on a turquoise background."
+        },
+        "caption": {
+          "de": "Startansicht mit Suche und Schnellzugriff",
+          "en": "Home screen with search and shortcuts"
+        }
+      },
+      {
+        "src": "assets/papergo-unterstuetzung.webp",
+        "alt": {
+          "de": "Vier Kacheln für BAföG, Kindergeld, Arbeitslosengeld und Rente.",
+          "en": "Four tiles for BAföG, child benefit, unemployment benefit and pensions."
+        },
+        "caption": {
+          "de": "Übersicht finanzieller Unterstützung",
+          "en": "Financial support overview"
+        }
+      },
+      {
+        "src": "assets/papergo-bafoeg.webp",
+        "alt": {
+          "de": "Drei Karten mit Leitfragen und Platzhaltertext für die BAföG-Checkliste.",
+          "en": "Three cards with guiding questions and placeholder text for a BAföG checklist."
+        },
+        "caption": {
+          "de": "BAföG-Detailansicht mit beispielhafter Checkliste",
+          "en": "BAföG detail screen with a sample checklist"
+        }
+      }
+    ],
+    "models": [
+      {
+        "src": "assets/papergo-empathy-map.webp",
+        "title": {
+          "de": "Empathy Map",
+          "en": "Empathy map"
+        },
+        "description": {
+          "de": "Die Map bündelt typische Gedanken, Beobachtungen und Verhaltensweisen rund um Papierkram. Sie stellt Frust über unverständliche Formulare und verstreute Unterlagen dem Wunsch nach einem übersichtlichen, zentralen Zugang gegenüber.",
+          "en": "The map brings together typical thoughts, observations and behaviours around paperwork. It pairs frustrations with unclear forms and scattered documents with the desire for one clear place to find everything."
+        }
+      },
+      {
+        "src": "assets/papergo-double-diamond.webp",
+        "title": {
+          "de": "Double Diamond",
+          "en": "Double Diamond"
+        },
+        "description": {
+          "de": "Das Modell zeigt, wie Nutzerprobleme, eigene Recherche und Nutzerideen zunächst gesammelt und dann eingegrenzt wurden. Checklisten, Suche und Themenbereiche gehören zu den Ideen im Lösungsraum.",
+          "en": "The model shows how user problems, research and user ideas were gathered and narrowed down. Checklists, search and topic areas are among the ideas in the solution space."
+        }
+      },
+      {
+        "src": "assets/papergo-anforderungen.webp",
+        "title": {
+          "de": "Anforderungen an das Bürokratie-System",
+          "en": "Requirements for the paperwork tool"
+        },
+        "description": {
+          "de": "Das Blütenmodell fasst Gestaltungsziele wie verständliche Sprache, eine klare Übersicht, Vertrauenswürdigkeit und ortsunabhängigen Zugang zusammen.",
+          "en": "The flower diagram groups design goals such as plain language, a clear overview, trustworthiness and access from anywhere."
+        }
+      },
+      {
+        "src": "assets/papergo-nutzungszyklus.webp",
+        "title": {
+          "de": "Nutzungszyklus",
+          "en": "Usage cycle"
+        },
+        "description": {
+          "de": "Der Zyklus verbindet Auslöser wie Fristen oder Behördenpost mit Aufgaben wie dem Bearbeiten und Ablegen von Unterlagen. Er hält erwartete Vorteile und mögliche Erweiterungen wie Erinnerungen fest.",
+          "en": "The cycle connects triggers such as deadlines and official letters with tasks such as completing and filing documents. It outlines expected benefits and possible additions such as reminders."
+        }
+      }
+    ],
+    "personas": [
+      {
+        "src": "assets/papergo-persona-jasmin.webp",
+        "title": "Jasmin",
+        "description": {
+          "de": "Jasmin möchte Papierkram schnell erledigen. Sie braucht einen Überblick darüber, welche Formulare sie für ihre Aufgaben benötigt.",
+          "en": "Jasmin wants to get paperwork done quickly. She needs a clear overview of the forms required for each task."
+        }
+      },
+      {
+        "src": "assets/papergo-persona-felix.webp",
+        "title": "Felix",
+        "description": {
+          "de": "Felix schiebt Papierkram auf und lässt dabei Fristen verstreichen. Verständliche Formulare und klare nächste Schritte sollen ihm den Einstieg erleichtern.",
+          "en": "Felix puts off paperwork and misses deadlines. Plain-language forms and clear next steps would help him get started."
+        }
+      },
+      {
+        "src": "assets/papergo-persona-andrea.webp",
+        "title": "Andrea",
+        "description": {
+          "de": "Andrea organisiert Unterlagen für ihre Familie neben dem Beruf. Sie möchte wichtige Dokumente zentral ablegen und schnell wiederfinden.",
+          "en": "Andrea manages her family’s paperwork alongside her job. She wants to store important documents in one place and find them quickly."
+        }
+      },
+      {
+        "src": "assets/papergo-persona-ekaterina.webp",
+        "title": "Ekaterina",
+        "description": {
+          "de": "Ekaterina plant ihren ersten Umzug für das Studium. Sie braucht verständliche Informationen dazu, wo, wann und wie sie sich ummelden und Anträge stellen kann.",
+          "en": "Ekaterina is preparing to move away for university. She needs clear information on where, when and how to register her new address and submit applications."
+        }
+      }
+    ],
+    "role": {
+      "de": "App-Konzeption und Gestaltung der Benutzeroberfläche",
+      "en": "App concept and user interface design"
+    }
+  },
+  {
+    "slug": "ai-evolution",
+    "title": "The Game has Changed | AI Evolution",
+    "categories": [
+      "video"
+    ],
+    "cover": "assets/ai-evolution.webp",
+    "order": 15,
+    "visible": true,
+    "placeholder": false,
+    "description": {
+      "de": "Videoprojekt zur Entwicklung künstlicher Intelligenz.",
+      "en": "Video project about the evolution of artificial intelligence."
+    },
+    "video": {
+      "type": "youtube",
+      "id": "Fn8aeJ9JvSo",
+      "poster": "assets/ai-evolution.webp"
+    }
+  },
+  {
+    "slug": "leben",
+    "title": "Leben | Concept Video",
+    "categories": [
+      "video"
+    ],
+    "cover": "assets/leben.webp",
+    "order": 17,
+    "visible": true,
+    "placeholder": false,
+    "description": {
+      "de": "Konzeptvideo im Hochformat, entstanden als Bewerbungsaufgabe.",
+      "en": "Vertical concept video created as part of a job application."
+    },
+    "video": {
+      "type": "youtube",
+      "id": "kaoj1qj8mCw",
+      "format": "portrait",
+      "poster": "assets/leben.webp"
+    }
+  },
+  {
+    "slug": "museum-fuer-digitale-kunst",
+    "title": {
+      "de": "Museum für Digitale Kunst",
+      "en": "Museum of Digital Art"
+    },
+    "categories": [
+      "graphic"
+    ],
+    "cover": "assets/museum-zeichen.webp",
+    "coverAlt": {
+      "de": "Geometrisches Museumszeichen auf violetten, hellblauen und malvenfarbenen Flächen.",
+      "en": "Geometric museum mark against violet, light blue and mauve blocks."
+    },
+    "order": 24,
+    "visible": true,
+    "placeholder": false,
+    "description": {
+      "de": "Grafikdesign-Projekt zur Entwicklung eines Logos für ein fiktives Museum für Digitale Kunst. Der Entwurf reicht von der ersten Ideenfindung bis zur Anwendung auf einer Visitenkarte.",
+      "en": "A graphic design project to create a logo for a fictional museum of digital art, from early exploration to its application on a business card."
+    },
+    "approach": {
+      "de": "Aus Skizzen zu Strukturen, Grundformen und Buchstaben entstand ein geometrisches Zeichen. Violett, Hellblau und Malve verbinden beide Seiten der Visitenkarte.",
+      "en": "Early studies of structures, basic shapes and letterforms led to a geometric mark. Violet, light blue and mauve tie the two sides of the business card together."
+    },
+    "gallery": [
+      {
+        "src": "assets/museum-visitenkarte.webp",
+        "alt": {
+          "de": "Vorderseite mit Wort-Bild-Marke und fiktiven Kontaktdaten.",
+          "en": "Business card front with the wordmark, symbol and fictional contact details."
+        },
+        "caption": {
+          "de": "Visitenkarte · Vorderseite",
+          "en": "Business card · front"
+        }
+      },
+      {
+        "src": "assets/museum-zeichen.webp",
+        "alt": {
+          "de": "Rückseite mit großformatigem Zeichen und geometrischen Farbflächen.",
+          "en": "Business card back featuring the large mark over geometric blocks of colour."
+        },
+        "caption": {
+          "de": "Visitenkarte · Rückseite mit Bildmarke",
+          "en": "Business card · back with the symbol"
+        }
+      }
+    ],
+    "models": [
+      {
+        "src": "assets/museum-mindmap.webp",
+        "title": {
+          "de": "Mindmap zur Ausrichtung",
+          "en": "Concept mind map"
+        },
+        "description": {
+          "de": "Die Mindmap sammelt Ideen zu Zielgruppe, gewünschter Wirkung und analogen sowie digitalen Ausstellungserlebnissen.",
+          "en": "The mind map gathers ideas about the audience, intended impression and physical and digital exhibition experiences."
+        }
+      },
+      {
+        "src": "assets/museum-skizzen.webp",
+        "title": {
+          "de": "Skizzen zur Logoentwicklung",
+          "en": "Logo development sketches"
+        },
+        "description": {
+          "de": "Fünf Reihen untersuchen mögliche Strukturen, geometrische Grundformen, Vereinfachungen und Buchstabenvarianten.",
+          "en": "Five rows explore potential structures, geometric shapes, simplified forms and letterform variations."
+        }
+      },
+      {
+        "src": "assets/museum-moodboard.webp",
+        "title": {
+          "de": "Moodboard",
+          "en": "Mood board"
+        },
+        "description": {
+          "de": "Digitale Kunstinstallationen, leuchtende Farben und abstrakte Formen geben die visuelle Richtung vor. Schriftproben von MuseoModerno und Raleway ergänzen die Bildreferenzen.",
+          "en": "Digital art installations, luminous colours and abstract forms set the visual direction. Samples of MuseoModerno and Raleway sit alongside the visual references."
+        }
+      },
+      {
+        "src": "assets/museum-farbwelt.webp",
+        "title": {
+          "de": "Farbwelt",
+          "en": "Colour palette"
+        },
+        "description": {
+          "de": "Die Farbtafel dokumentiert die Palette aus Violett, Hellblau und Pink mit Hexwerten für den Bildschirm und CMYK-Werten für den Druck.",
+          "en": "The colour board documents the violet, light blue and pink palette, with hex values for screens and CMYK values for print."
+        }
+      }
+    ],
+    "role": {
+      "de": "Logoentwicklung und Gestaltung der Visitenkarte",
+      "en": "Logo development and business card design"
+    }
+  },
+  {
+    "slug": "peru-dschungel-tour",
+    "title": {
+      "de": "Peru – Dschungel-Tour",
+      "en": "Peru – Jungle Tour"
+    },
+    "categories": [
+      "digital"
+    ],
+    "cover": "assets/peru-webdesign-desktop.webp",
+    "coverAlt": {
+      "de": "Desktop-Entwürfe für die fiktive Peru-Dschungel-Tour.",
+      "en": "Desktop layouts for the fictional Peru jungle tour."
+    },
+    "order": 26,
+    "visible": true,
+    "placeholder": false,
+    "description": {
+      "de": "Ein fiktives Webdesign-Konzept für eine Dschungel-Tour in Peru. Die Entwürfe zeigen für Desktop und Smartphone den Weg vom ersten Eindruck über die Tourbeschreibung bis zu Terminen und Preisen.",
+      "en": "A fictional website concept for a jungle tour in Peru. The desktop and mobile layouts take visitors from the landing page through the tour details to dates and pricing."
+    },
+    "approach": {
+      "de": "Großformatige Landschaftsaufnahmen, dunkle Grüntöne und handschriftlich wirkende Überschriften greifen die Atmosphäre der Reise auf. Die Tourdetails, der Terminkalender und die Preisübersicht geben der Website eine klare Struktur.",
+      "en": "Large landscape photographs, deep greens and hand-lettered headings set the tone for the trip. The tour details, date picker and pricing overview give the site a clear structure."
+    },
+    "software": [
+      "Figma"
+    ],
+    "preview": "https://www.figma.com/file/WbBKQhbYBuXbGi7G62bbRH/Webdesign---Final?node-id=0:1&t=XKYsnpaE4JpZy4Nq-1",
+    "previewLabel": {
+      "de": "Figma-Prototyp öffnen",
+      "en": "Open Figma prototype"
+    },
+    "gallery": [
+      {
+        "src": "assets/peru-webdesign-desktop.webp",
+        "alt": {
+          "de": "Desktop-Entwürfe für Startseite, Tourdetails und Termine und Preise.",
+          "en": "Desktop designs for the home page, tour details, and dates and pricing."
+        },
+        "caption": {
+          "de": "Desktop-Entwürfe",
+          "en": "Desktop designs"
+        },
+        "fullSize": true
+      },
+      {
+        "src": "assets/peru-webdesign-mobil.webp",
+        "alt": {
+          "de": "Mobilentwürfe für Startseite, Tourdetails und Termine und Preise.",
+          "en": "Mobile designs for the home page, tour details, and dates and pricing."
+        },
+        "caption": {
+          "de": "Mobilentwürfe",
+          "en": "Mobile designs"
+        },
+        "fullSize": true
+      }
+    ],
+    "models": [
+      {
+        "src": "assets/peru-webdesign-zielgruppe.webp",
+        "title": {
+          "de": "Zielgruppenanalyse und Personae",
+          "en": "Audience analysis and personas"
+        },
+        "description": {
+          "de": "Die Analyse beschreibt die Zielgruppe für die fiktive Tour. Zwei Personae veranschaulichen, was Interessierte an einem Abenteuer reizt und was ihnen die Entscheidung erschwert.",
+          "en": "The analysis defines the audience for the fictional tour. Two personas illustrate what draws prospective travellers to an adventure and what makes the decision harder."
+        }
+      },
+      {
+        "src": "assets/peru-webdesign-moodboard.webp",
+        "title": {
+          "de": "Moodboard",
+          "en": "Mood board"
+        },
+        "description": {
+          "de": "Landschaftsfotos, dunkle Grüntöne und Schriftproben von Brushfix und Montserrat geben die visuelle Richtung vor.",
+          "en": "Landscape photography, deep greens and samples of Brushfix and Montserrat set the visual direction."
+        }
+      },
+      {
+        "src": "assets/peru-webdesign-styleguide.webp",
+        "title": {
+          "de": "Visueller Stil und UI-Elemente",
+          "en": "Visual style and UI elements"
+        },
+        "description": {
+          "de": "Die Übersicht zeigt, wie Logo, Farben, Buttons, Karussell-Navigation und Typografie auf der Website zusammenspielen.",
+          "en": "The board shows how the logo, colours, buttons, carousel navigation and typography work together on the site."
+        }
+      },
+      {
+        "src": "assets/peru-webdesign-wireframes-desktop.webp",
+        "title": {
+          "de": "Desktop-Wireframes",
+          "en": "Desktop wireframes"
+        },
+        "description": {
+          "de": "Die Wireframes zeigen die Struktur von Startseite, Tourdetails und der Seite für Termine und Preise.",
+          "en": "The wireframes show the structure of the home page, tour details, and dates and pricing."
+        }
+      },
+      {
+        "src": "assets/peru-webdesign-wireframes-mobil.webp",
+        "title": {
+          "de": "Mobile Wireframes",
+          "en": "Mobile wireframes"
+        },
+        "description": {
+          "de": "Die mobilen Wireframes übertragen diese drei Seiten auf schmale, einspaltige Ansichten.",
+          "en": "The mobile wireframes adapt the same three pages to narrow, single-column layouts."
+        }
+      }
+    ],
+    "role": {
+      "de": "Webdesign-Konzept und Entwürfe für Desktop und Smartphone",
+      "en": "Web design concept and desktop and mobile layouts"
+    }
+  },
+  {
+    "slug": "cafe-morgenrot",
+    "title": "Café Morgenrot",
+    "categories": [
+      "graphic"
+    ],
+    "cover": "assets/cafe-morgenrot-aufmacher.webp",
+    "coverAlt": {
+      "de": "Redaktioneller Aufmacher mit mehrspaltigem Text, roten Akzenten und Fotos zur Kaffeekooperative.",
+      "en": "Editorial opener with multi-column text, red accents and photos of the coffee cooperative."
+    },
+    "order": 11,
+    "visible": true,
+    "placeholder": false,
+    "description": {
+      "de": "Ein Corporate-Design-Konzept für das Café Morgenrot, entstanden als Studienprojekt. Die Aufgabe umfasste einen redaktionellen Aufmacher und Social-Media-Posts zum Thema Kaffee und soziale Verantwortung. Alle Entwürfe habe ich in Adobe InDesign erstellt.",
+      "en": "A corporate design concept for Café Morgenrot, created as a university project. The brief called for an editorial opener and social media posts about coffee and social responsibility. I created all the layouts in Adobe InDesign."
+    },
+    "approach": {
+      "de": "Der Aufmacher führt mit einem mehrspaltigen Layout, Fotografien und rot hervorgehobenen Zitaten in die Geschichte der Kaffeekooperative Aprolma ein. Zwei Instagram-Mockups übersetzen das Thema ins Hochformat: eines mit einem Gruppenfoto, das andere mit einer Vorschau auf die redaktionellen Seiten.",
+      "en": "The opener introduces the story of the Aprolma coffee cooperative through a multi-column layout, photographs and pull quotes highlighted in red. Two Instagram mockups bring the story to a vertical format: one leads with a group photo, the other with a preview of the editorial spreads."
+    },
+    "software": [
+      "Adobe InDesign"
+    ],
+    "models": [
+      {
+        "src": "assets/cafe-morgenrot-recherche.webp",
+        "title": {
+          "de": "Recherche zum Café",
+          "en": "Research on the café"
+        },
+        "description": {
+          "de": "Die Recherche stellt das Café-Kollektiv vor und sammelt Stichpunkte zu Street Art, offenem Austausch und fairem Handel als Ausgangspunkt für die Gestaltung.",
+          "en": "The research introduces the café collective and gathers ideas around street art, open exchange and fair trade as a starting point for the design."
+        }
+      }
+    ],
+    "gallery": [
+      {
+        "src": "assets/cafe-morgenrot-aufmacher.webp",
+        "caption": {
+          "de": "Redaktioneller Aufmacher",
+          "en": "Editorial opener"
+        },
+        "alt": {
+          "de": "Doppelseite mit Überschrift, Textspalten, hervorgehobenem Zitat und Foto der Kooperative.",
+          "en": "Spread with a headline, text columns, a pull quote and a photo of the cooperative."
+        },
+        "fullSize": true
+      },
+      {
+        "src": "assets/cafe-morgenrot-folgeseiten.webp",
+        "caption": {
+          "de": "Redaktionelle Folgeseiten",
+          "en": "Editorial follow-up spread"
+        },
+        "alt": {
+          "de": "Doppelseite mit weiterführendem Text sowie Bildern vom Café und von Kaffeeverpackungen.",
+          "en": "Follow-up spread with text, a photo of the café and images of coffee packaging."
+        },
+        "fullSize": true
+      },
+      {
+        "src": "assets/cafe-morgenrot-social-foto.webp",
+        "caption": {
+          "de": "Instagram-Mockup · Fotomotiv",
+          "en": "Instagram mockup · photo-led design"
+        },
+        "alt": {
+          "de": "Entwurf eines Instagram-Posts mit Gruppenfoto und rot hinterlegter Überschrift.",
+          "en": "Mock Instagram post with a group photo and a headline on red blocks."
+        },
+        "fullSize": true
+      },
+      {
+        "src": "assets/cafe-morgenrot-social-layout.webp",
+        "caption": {
+          "de": "Instagram-Mockup · Layoutmotiv",
+          "en": "Instagram mockup · layout-led design"
+        },
+        "alt": {
+          "de": "Entwurf eines Instagram-Posts mit übereinandergelegten Magazinseiten auf rotem Hintergrund.",
+          "en": "Mock Instagram post showing layered editorial spreads on a red background."
+        },
+        "fullSize": true
+      }
+    ],
+    "role": {
+      "de": "Editorial Design und Gestaltung der Social-Media-Mockups",
+      "en": "Editorial design and social media mockup design"
+    }
+  },
+  {
+    "slug": "villa-oliveto",
+    "title": {
+      "de": "Villa Oliveto",
+      "en": "Villa Oliveto"
+    },
+    "categories": [
+      "digital"
+    ],
+    "cover": "assets/villa-oliveto-flaschen-olivgruen.webp",
+    "coverAlt": {
+      "de": "Drei olivgrüne Flaschen mit unterschiedlichen Ansichten des Etiketts auf einer Marmorfläche.",
+      "en": "Three olive-green bottles showing different views of the label on a marble surface."
+    },
+    "order": 41,
+    "visible": true,
+    "placeholder": false,
+    "description": {
+      "de": "Website-Konzept für die fiktive Olivenölmarke Villa Oliveto. Der Entwurf verbindet die Produktvorstellung für einen Onlineshop mit Rezeptideen und einem Instagram-Bereich.",
+      "en": "A website concept for Villa Oliveto, a fictional olive oil brand. The design combines an online shop product showcase with recipe ideas and an Instagram section."
+    },
+    "approach": {
+      "de": "Olivgrün, Gelb und Weiß prägen die Website und greifen die Farben der Flaschen-Mockups auf. Olivenzweige und mediterrane Food-Fotografie verbinden die Produktvorstellung mit den Rezepten.",
+      "en": "Olive green, yellow and white carry the palette of the bottle mockups into the website. Olive branches and Mediterranean food photography tie the product showcase to the recipes."
+    },
+    "gallery": [
+      {
+        "src": "assets/villa-oliveto-startseite.webp",
+        "alt": {
+          "de": "Website-Entwurf mit drei Olivenölflaschen, Produktmerkmalen und einer Produktvorstellung.",
+          "en": "Website layout with three olive oil bottles, product features and a product introduction."
+        },
+        "caption": {
+          "de": "Startseite und Produktvorstellung",
+          "en": "Home page and product introduction"
+        },
+        "fullSize": true
+      },
+      {
+        "src": "assets/villa-oliveto-rezepte.webp",
+        "alt": {
+          "de": "Website-Entwurf mit Rezeptkarussell, Instagram-Mockup und Fußbereich.",
+          "en": "Website layout with a recipe carousel, an Instagram mockup and the footer."
+        },
+        "caption": {
+          "de": "Rezepte und Instagram-Bereich",
+          "en": "Recipes and Instagram section"
+        },
+        "fullSize": true
+      },
+      {
+        "src": "assets/villa-oliveto-flaschen-olivgruen.webp",
+        "alt": {
+          "de": "Drei olivgrüne Flaschen mit unterschiedlichen Ansichten des Etiketts auf einer Marmorfläche.",
+          "en": "Three olive-green bottles showing different views of the label on a marble surface."
+        },
+        "caption": {
+          "de": "Flaschen-Mockup in Olivgrün",
+          "en": "Olive-green bottle mockup"
+        },
+        "fullSize": true
+      },
+      {
+        "src": "assets/villa-oliveto-flaschen-schwarz.webp",
+        "alt": {
+          "de": "Zwei schwarze Olivenölflaschen mit goldfarbener Beschriftung auf gelbem Hintergrund.",
+          "en": "Two black olive oil bottles with gold lettering on a yellow background."
+        },
+        "caption": {
+          "de": "Flaschen-Mockup in Schwarz",
+          "en": "Black bottle mockup"
+        },
+        "fullSize": true
+      },
+      {
+        "src": "assets/villa-oliveto-moodboard.webp",
+        "alt": {
+          "de": "Moodboard mit Olivgrün, Gelb, Weiß, Typografie, Holztextur und mediterranen Bildreferenzen, darunter als KI-generiert gekennzeichnete Motive.",
+          "en": "Mood board with olive green, yellow, white, typography, wood texture and Mediterranean imagery, including references marked as AI-generated."
+        },
+        "caption": {
+          "de": "Moodboard",
+          "en": "Mood board"
+        },
+        "fullSize": true
+      }
+    ],
+    "role": {
+      "de": "Website-Konzept und Gestaltung der Seitenentwürfe",
+      "en": "Website concept and page layout design"
+    }
+  }
+]
