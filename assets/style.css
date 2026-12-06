@@ -137,8 +137,6 @@ h2{font-size:clamp(38px,4.7vw,68px);font-weight:600;margin-bottom:22px}
 .external-video iframe{display:block;border:0;width:100%;aspect-ratio:16/9}
 .portrait-video iframe{max-width:380px;aspect-ratio:9/16;margin-inline:auto}
 .video-controls{padding:18px}
-.video-notice{margin:0 0 12px;color:var(--muted);font-size:13px;max-width:70ch}
-.video-notice a{text-decoration:underline;text-underline-offset:.2em}
 .video-original{display:inline-flex;align-items:center;gap:8px;margin:10px 0 0 12px;color:var(--muted);font-size:13px}
 .video-original:hover{color:var(--accent)}
 .legal a{text-decoration:underline}
