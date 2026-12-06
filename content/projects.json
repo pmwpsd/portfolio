@@ -22,7 +22,10 @@
     "role": {
       "de": "Mediendesign für Videoprojekte im Verlag",
       "en": "Media design for video projects at the publishing house"
-    }
+    },
+    "software": [
+      "After Effects"
+    ]
   },
   {
     "slug": "photoshop-bildkompositionen",
@@ -448,7 +451,11 @@
       "type": "youtube",
       "id": "Fn8aeJ9JvSo",
       "poster": "assets/ai-evolution.webp"
-    }
+    },
+    "software": [
+      "After Effects",
+      "Premiere Pro"
+    ]
   },
   {
     "slug": "leben",
@@ -469,7 +476,11 @@
       "id": "kaoj1qj8mCw",
       "format": "portrait",
       "poster": "assets/leben.webp"
-    }
+    },
+    "software": [
+      "After Effects",
+      "Premiere Pro"
+    ]
   },
   {
     "slug": "museum-fuer-digitale-kunst",
