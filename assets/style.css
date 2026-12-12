@@ -66,6 +66,8 @@ h2{font-size:clamp(38px,4.7vw,68px);font-weight:600;margin-bottom:22px}
 .work .project:nth-child(even){margin-top:42px}
 .project-image{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--surface)}
 .project-image img{height:100%;object-fit:cover;transition:transform .45s}
+.project-image:has(>img[src$="rift-dose.webp"]){background:url("rift-dose.webp") left center/5000% 100% no-repeat}
+.project-image>img[src$="rift-dose.webp"]{object-fit:contain;background:url("rift-dose.webp") right center/5000% 100% no-repeat;clip-path:inset(0 0 0 33%)}
 .app-image>img{object-fit:contain;background:var(--surface)}
 .project a:hover img{transform:scale(1.035)}
 .placeholder{position:absolute;top:12px;left:12px;padding:5px 8px;background:#131512;color:#f5f5ee;font:11px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.06em}
