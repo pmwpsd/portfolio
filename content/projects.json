@@ -464,7 +464,7 @@
     "categories": [
       "video"
     ],
-    "cover": "assets/leben.webp",
+    "cover": "assets/leben-3s.webp",
     "order": 17,
     "visible": true,
     "placeholder": false,
@@ -476,7 +476,7 @@
       "type": "youtube",
       "id": "kaoj1qj8mCw",
       "format": "portrait",
-      "poster": "assets/leben.webp"
+      "poster": "assets/leben-3s.webp"
     },
     "software": [
       "After Effects",
