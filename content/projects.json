@@ -903,9 +903,10 @@
       "en": "Still from RIFT"
     },
     "description": {
-      "de": "Ein KI-Videoprojekt im Hochformat.",
-      "en": "A vertical AI video project."
+      "de": "Für die fiktive Getränkemarke RIFT entstand eine 3D-Szene im Hochformat. Anhand meiner Prompts übernahm GPT Astra 6.3 die gesamte Modellierung und Animation in Blender. Auch das Rendering erfolgte in Blender.",
+      "en": "RIFT is a fictional beverage brand featured in this vertical 3D scene. Working from my prompts, GPT Astra 6.3 handled all the modeling and animation in Blender. The scene was also rendered in Blender."
     },
+    "software": ["Blender", "GPT Astra 6.3"],
     "video": {
       "type": "local",
       "format": "portrait",
