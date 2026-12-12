@@ -87,7 +87,7 @@ for (const lang of languages) {
       }
       const poster = v.poster ? ' poster="' + href(v.poster) + '"' : '';
       if (v.type === 'local') {
-        return '<video controls playsinline preload="none"' + poster + ' src="' + href(v.src) + '">' +
+        return '<video controls playsinline preload="none"' + (v.format === 'portrait' ? ' class="portrait-video"' : '') + poster + ' src="' + href(v.src) + '">' +
           (v.captions ? '<track kind="captions" src="' + href(v.captions) + '" srclang="' + lang + '">' : '') + '</video>';
       }
       const youtube = v.type === 'youtube' && /^[\w-]{11}$/.test(v.id);

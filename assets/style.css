@@ -135,7 +135,7 @@ h2{font-size:clamp(38px,4.7vw,68px);font-weight:600;margin-bottom:22px}
 .video-play-icon::after{content:"";margin-left:5%;width:29%;aspect-ratio:1;clip-path:polygon(0 0,100% 50%,0 100%);background:currentColor}
 .video-play:hover .video-play-icon,.video-play:focus-visible .video-play-icon{background:var(--accent);color:var(--bg);transform:scale(1.06)}
 .external-video iframe{display:block;border:0;width:100%;aspect-ratio:16/9}
-.portrait-video iframe{max-width:380px;aspect-ratio:9/16;margin-inline:auto}
+.portrait-video iframe,video.portrait-video{max-width:380px;aspect-ratio:9/16;margin-inline:auto}
 .video-controls{padding:18px}
 .video-original{display:inline-flex;align-items:center;gap:8px;margin:10px 0 0 12px;color:var(--muted);font-size:13px}
 .video-original:hover{color:var(--accent)}

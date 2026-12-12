@@ -34,8 +34,7 @@
       "en": "Photoshop Compositing"
     },
     "categories": [
-      "graphic",
-      "digital"
+      "graphic"
     ],
     "cover": "assets/photoshop-fantasy.webp",
     "coverAlt": {
@@ -151,7 +150,8 @@
     "slug": "lumivelo",
     "title": "Lumivelo",
     "categories": [
-      "app"
+      "app",
+      "ai"
     ],
     "order": 30,
     "visible": true,
@@ -223,7 +223,8 @@
     "slug": "who-else",
     "title": "Who Else?",
     "categories": [
-      "app"
+      "app",
+      "ai"
     ],
     "order": 40,
     "visible": true,
@@ -886,6 +887,30 @@
     "role": {
       "de": "Website-Konzept und Gestaltung der Seitenentwürfe",
       "en": "Website concept and page layout design"
+    }
+  },
+  {
+    "slug": "rift",
+    "title": "RIFT",
+    "categories": [
+      "ai"
+    ],
+    "order": 13,
+    "visible": true,
+    "cover": "assets/rift.webp",
+    "coverAlt": {
+      "de": "Standbild aus RIFT",
+      "en": "Still from RIFT"
+    },
+    "description": {
+      "de": "Ein KI-Videoprojekt im Hochformat.",
+      "en": "A vertical AI video project."
+    },
+    "video": {
+      "type": "local",
+      "format": "portrait",
+      "src": "assets/rift.mp4",
+      "poster": "assets/rift.webp"
     }
   }
 ]

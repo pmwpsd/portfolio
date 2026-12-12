@@ -8,7 +8,7 @@ const de = {
   workLabel: 'Portfolio', work: 'Selected Work', all: 'Alle Projekte',
   performanceNote: 'Performance-Ad-Konzepte sind auf Anfrage verfügbar.',
   performanceAction: 'Arbeitsproben anfragen',
-  categories: { motion: 'Motion Design', video: 'Video Production', graphic: 'Graphic Design', digital: 'Digital Design', app: 'App Design', learning: 'E-Learning' },
+  categories: { motion: 'Motion Design', video: 'Video Production', graphic: 'Graphic Design', digital: 'Webdesign', app: 'App Design', learning: 'E-Learning', ai: 'KI' },
   placeholder: 'Platzhalter', view: 'Projekt ansehen',
   appScreen: 'Screenshot folgt', preview: 'Interaktive Vorschau öffnen',
   about: 'Über mich', aboutTitle: 'Gestaltung, die erklärt.',
@@ -41,6 +41,7 @@ const de = {
 };
 const en = {
   ...de,
+  categories: { ...de.categories, digital: 'Web Design', ai: 'AI' },
   nav: ['Work', 'About', 'Contact'],
   description: 'Portfolio of Pascal Wagner, a multidisciplinary media designer working across graphic design, motion design and digital products, based near Stuttgart.',
   heroRole: 'Media Design',
