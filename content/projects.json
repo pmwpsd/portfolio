@@ -897,10 +897,10 @@
     ],
     "order": 13,
     "visible": true,
-    "cover": "assets/rift-dose.webp",
+    "cover": "assets/rift-splash.webp",
     "coverAlt": {
-      "de": "Orangefarbene RIFT-Dose der Sorte Blood Orange",
-      "en": "Orange RIFT Blood Orange can"
+      "de": "Wasser spritzt aus der geöffneten RIFT-Dose",
+      "en": "Water splashing out of the open RIFT can"
     },
     "description": {
       "de": "Für die fiktive Getränkemarke RIFT entstand eine 3D-Szene im Hochformat. Anhand meiner Prompts übernahm GPT Astra 6.3 die gesamte Modellierung und Animation in Blender. Auch das Rendering erfolgte in Blender.",
@@ -911,7 +911,7 @@
       "type": "local",
       "format": "portrait",
       "src": "assets/rift.mp4",
-      "poster": "assets/rift-dose.webp"
+      "poster": "assets/rift-splash.webp"
     }
   }
 ]
