@@ -45,14 +45,6 @@
       const col=all('.filters button').indexOf(tile)%(wide?3:2);
       gsap.from(tile,{rotationX:wide?-52:-24,y:wide?64:32,opacity:0,ease:'power2.out',
         scrollTrigger:scrub(tile,'top '+(100-col*3)+'%','top '+(75-col*4)+'%')});
-      if(wide && matchMedia('(pointer:fine)').matches){
-        const x=gsap.quickTo(tile,'x',{duration:.32}),y=gsap.quickTo(tile,'y',{duration:.32});
-        listen(tile,'pointermove',e=>{
-          const r=tile.getBoundingClientRect();
-          x((e.clientX-r.left-r.width/2)*.046);y((e.clientY-r.top-r.height/2)*.09);
-        });
-        listen(tile,'pointerleave',()=>{x(0);y(0)});
-      }
     }
     const grid=$('.carousel');
     listen($('#work'),'click',e=>{
