@@ -58,11 +58,14 @@ h2{font-size:clamp(38px,4.7vw,68px);font-weight:600;margin-bottom:22px}
 .detail p,.about p,.skills p,.contact p:not(.kicker){color:var(--muted)}
 .filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:56px}
 .filters button{isolation:isolate;position:relative;overflow:hidden;text-align:left;background:#19191a;border:1px solid var(--line);padding:clamp(12px,1.4vw,22px);display:flex;align-items:end;min-height:clamp(110px,10vw,148px);font-size:clamp(17px,1.6vw,24px);font-weight:700;letter-spacing:-.04em;line-height:1.15}
-.filters img,.filters button:after{position:absolute;inset:0;height:100%;object-fit:cover;z-index:-2;filter:grayscale(1);opacity:.64;transition:transform .5s,filter .4s}
-.filters button:after{content:"";z-index:-1;background:linear-gradient(180deg,#0004,#090909ee);opacity:1}
+.filters img{position:absolute;inset:0;height:100%;object-fit:cover;z-index:-2;filter:grayscale(1);opacity:.64;transition:transform .5s,filter .4s}
+/* Overlap the moving image to cover fractional pixels at the clip edges. */
+.filters button:after{content:"";position:absolute;inset:-3px;z-index:-1;background:linear-gradient(180deg,#0004,#090909ee);pointer-events:none}
+.filters button:before{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px var(--line);pointer-events:none}
 .filters small{position:absolute;right:13px;top:12px;font:13px var(--mono)}
 .filters button:is(:hover,[aria-pressed=true]) img{filter:none;transform:scale(1.08)}
-.filters button[aria-pressed=true]{border-color:var(--accent);box-shadow:inset 0 -4px var(--accent)}
+.filters button[aria-pressed=true]{border-color:var(--accent)}
+.filters button[aria-pressed=true]:before{box-shadow:inset 0 -3px var(--accent)}
 .reset-work,.step{border:1px solid var(--line);background:var(--surface);border-radius:40px}
 .reset-work{font-size:13px;padding:9px 16px;flex:none}
 .reset-work[aria-pressed=true],.reset-work:hover,.step:hover{background:var(--accent);color:var(--bg)}
