@@ -32,4 +32,6 @@ jobs:
           path: dist
       - uses: actions/deploy-pages@v4
         id: deploy
+        with:
+          timeout: 1200000
 
