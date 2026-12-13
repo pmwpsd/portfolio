@@ -183,14 +183,21 @@ for (const lang of languages) {
       </section>
       ${profile.showreel ? '<section class="frame section" id="showreel"><h2>' + t.showreel + '</h2>' + video(profile.showreel) + '</section>' : ''}
       <section class="frame section work" id="work"><div class="section-top"><h2>${t.work}<span>.</span></h2>
-        <div class="filters" hidden>
-          <div class="filter-buttons" role="group" aria-label="${t.categoryFilter}">${categories.map(([key,label]) => '<button type="button" data-filter="' + key + '" aria-pressed="' + (key === 'all') + '">' + label + '</button>').join('')}</div>
-          <details class="filter-menu">
-            <summary><span>${t.categoryFilter}</span><strong>${t.all}</strong></summary>
-            <div class="filter-options">${categories.map(([key,label]) => '<button type="button" data-filter="' + key + '" aria-pressed="' + (key === 'all') + '">' + label + '</button>').join('')}</div>
-          </details>
-        </div>
-      </div><div class="projects" id="project-grid">${projects.map(p => card(p)).join('')}</div><p class="sr-only" role="status" id="filter-status" data-empty="${t.noProjects}"></p>
+        <button hidden class="reset-work" data-filter="all" aria-pressed="true">${t.all}</button>
+      </div>
+      <div hidden class="filters" role="group" aria-label="${t.categoryFilter}">
+        ${categories.slice(1).map(([key,label]) => {
+          const items = projects.filter(p=>p.categories.includes(key));
+          const sample = items.find(p=>p.slug===({graphic:'photoshop-bildkompositionen',video:'leben',digital:'peru-dschungel-tour','3d':'gaming-pc',ai:'rift',app:'lumivelo'})[key]) || items.find(p=>p.cover);
+          return '<button data-filter="'+key+'" aria-pressed="false">'+(sample ? image(sample.cover) : '')+'<span>'+label+'</span><small aria-hidden="true">'+String(items.length).padStart(2,'0')+'</small></button>';
+        }).join('')}
+      </div>
+      <div class="reel" role="region" aria-label="${t.work}">
+        <button hidden class="step prev" aria-label="${lang==='de'?'Vorheriges Projekt':'Previous project'}" aria-controls="project-grid">←</button>
+        <div class="projects" id="project-grid">${projects.map(p => card(p)).join('')}</div>
+        <button hidden class="step next" aria-label="${lang==='de'?'Nächstes Projekt':'Next project'}" aria-controls="project-grid">→</button>
+      </div>
+      <p role="status" id="filter-status"></p>
         <p class="work-note">${t.performanceNote} <a href="#contact">${t.performanceAction} ${arrow}</a></p>
       </section>
       <section class="frame section about" id="about"><div><p class="kicker">${t.about}</p><h2>${t.aboutTitle}</h2><p>${t.bio}</p><p>${t.philosophy}</p></div>
