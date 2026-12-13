@@ -56,7 +56,7 @@ h2{font-size:clamp(38px,4.7vw,68px);font-weight:600;margin-bottom:22px}
 .section-top{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:23px}
 .section-top h2{margin-bottom:0}
 .detail p,.about p,.skills p,.contact p:not(.kicker){color:var(--muted)}
-.filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:32px}
+.filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:56px}
 .filters button{isolation:isolate;position:relative;overflow:hidden;text-align:left;background:#19191a;border:1px solid var(--line);padding:clamp(12px,1.4vw,22px);display:flex;align-items:end;min-height:clamp(110px,10vw,148px);font-size:clamp(17px,1.6vw,24px);font-weight:700;letter-spacing:-.04em;line-height:1.15}
 .filters img,.filters button:after{position:absolute;inset:0;height:100%;object-fit:cover;z-index:-2;filter:grayscale(1);opacity:.64;transition:transform .5s,filter .4s}
 .filters button:after{content:"";z-index:-1;background:linear-gradient(180deg,#0004,#090909ee);opacity:1}
@@ -175,7 +175,7 @@ h2{font-size:clamp(38px,4.7vw,68px);font-weight:600;margin-bottom:22px}
 @media(max-width:700px){
   .section-top h2{font-size:clamp(25px,7vw,38px)}
   .reset-work{font-size:12px;padding:8px 10px}
-  .filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:20px}
+  .filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:36px}
   .filters button{min-height:88px;font-size:clamp(15px,4vw,20px)}
   .carousel .project{flex-basis:100%}
   .reel{margin:0}
