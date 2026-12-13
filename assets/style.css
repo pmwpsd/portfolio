@@ -187,7 +187,7 @@ h2{font-size:clamp(38px,4.7vw,68px);font-weight:600;margin-bottom:22px}
   .frame{width:calc(100% - 36px)}
   .site-header{height:65px;grid-template-columns:auto 1fr auto;gap:14px}
   .site-header nav{justify-content:center;gap:clamp(8px,3vw,18px);font-size:12px}
-  .hero{min-height:auto;display:block;overflow:hidden}
+  .hero{min-height:auto;display:block;overflow:clip}
   .hero-art{object-position:center;opacity:.36}
   .hero::before{background:linear-gradient(90deg,#141415b8,#14141555),linear-gradient(0deg,var(--bg),transparent 72%)}
   .hero-content{padding:66px 0 45px}
@@ -210,3 +210,41 @@ h2{font-size:clamp(38px,4.7vw,68px);font-weight:600;margin-bottom:22px}
 
 
 .email-reveal{min-height:44px;padding:8px 14px;border:1px solid currentColor;border-radius:8px;background:transparent;color:var(--accent);font:inherit;font-weight:800;cursor:pointer}
+
+/* Motion follows the scroll position. Unsupported browsers retain the static layout. */
+@media (prefers-reduced-motion:no-preference){
+  @supports (animation-timeline:view()) and (animation-range:entry-crossing 100px){
+    @keyframes read-progress{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+    @keyframes drift{to{transform:translateY(12%) scale(1.09)}}
+    @keyframes expand-frame{from{transform:scale(.88);clip-path:inset(0 13% round 24px)}to{transform:none;clip-path:inset(0)}}
+    @keyframes rise{from{opacity:.15;transform:translateY(32px)}to{opacity:1;transform:none}}
+    @keyframes slide-title{from{transform:translateX(-4%);opacity:.25}to{transform:none;opacity:1}}
+    body::before{
+      content:"";position:fixed;inset:0 0 auto;height:2px;z-index:10;
+      background:var(--accent);pointer-events:none;transform-origin:left;
+      animation:read-progress linear both;animation-timeline:scroll(root);
+    }
+    .hero{overflow:clip}
+    .hero-art{
+      animation:drift linear both;animation-timeline:scroll(root);
+      animation-range:65px 665px;
+    }
+    #showreel .external-video:not(:has(iframe)),.about-portrait{
+      animation:expand-frame linear backwards;animation-timeline:view();
+      animation-range:entry-crossing 0px entry-crossing min(34vh,260px);
+    }
+    .section h2,.filters button,.timeline li,.skills>div,.gallery figure,.model-grid figure{
+      animation:rise linear backwards;animation-timeline:view();
+      animation-range:entry-crossing 0px entry-crossing var(--reveal,120px);
+    }
+    .section h2{animation-name:slide-title}
+    .filters button:nth-child(3n+2),.timeline li:nth-child(2),.skills>div:nth-child(even){--reveal:155px}
+    .filters button:nth-child(3n),.timeline li:nth-child(3){--reveal:190px}
+    @media(max-width:700px){
+      .filters button:nth-child(odd){--reveal:95px}
+      .filters button:nth-child(even){--reveal:130px}
+    }
+    .filters button:focus-visible,.gallery figure:focus-within,.model-grid figure:focus-within,
+    #showreel .external-video:focus-within{animation:none}
+  }
+}
