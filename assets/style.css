@@ -62,8 +62,11 @@ h2{font-size:clamp(38px,4.7vw,68px);font-weight:600;margin-bottom:22px}
 .filters button:hover{border-color:var(--accent);color:var(--accent)}
 .filters button[aria-pressed=true]{color:var(--accent);border-color:var(--accent)}
 .projects,.skills,.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}
-.work .projects{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);column-gap:clamp(24px,6vw,95px);align-items:start}
-.work .project:nth-child(even){margin-top:42px}
+.work .projects{grid-auto-rows:1fr;column-gap:clamp(24px,6vw,95px)}
+.project{min-width:0}
+.project>a{display:flex;flex-direction:column;height:100%}
+.project .project-image{width:100%;flex:none}
+.project-info{flex:1;overflow-wrap:anywhere}
 .project-image{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--surface)}
 .project-image img{height:100%;object-fit:cover;transition:transform .45s}
 .project-image img[src$="rift-splash.webp"]{object-position:center 65%}
@@ -178,7 +181,6 @@ h2{font-size:clamp(38px,4.7vw,68px);font-weight:600;margin-bottom:22px}
   .about:has(.about-portrait){grid-template-columns:1fr;gap:22px}
   .about-portrait{width:min(80%,320px);justify-self:center}
   .about:has(.about-portrait) .timeline{grid-template-columns:1fr;gap:0}
-  .work .project:nth-child(even){margin-top:0}
   .section-top{margin-bottom:18px}
   .footer div{gap:12px;flex-wrap:wrap;justify-content:flex-end}
   .detail-image{aspect-ratio:16/10}
