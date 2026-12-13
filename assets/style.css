@@ -227,5 +227,4 @@ h2{font-size:clamp(38px,4.7vw,68px);font-weight:600;margin-bottom:22px}
   .project>a{transform-origin:center}
   .work .projects.carousel{overflow-y:hidden}
   .section:has(.filters){overflow:visible}
-  .flying-cover{position:absolute;pointer-events:none;z-index:12;object-fit:cover}
 }

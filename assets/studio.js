@@ -55,24 +55,8 @@
       }
     }
     const grid=$('.carousel');
-    let flight;
     listen($('#work'),'click',e=>{
-      const tile=e.target.closest('.filters button');
-      if(!e.target.closest('[data-filter]')) return;
-      flight?.kill(); $('.flying-cover')?.remove();
-      ScrollTrigger.refresh();
-      const dest=grid.querySelector('.project:not([hidden]) .project-image');
-      const img=tile?.querySelector('img');
-      if(!img||!dest) return;
-      const a=tile.getBoundingClientRect(),b=dest.getBoundingClientRect();
-      const ghost=new Image();
-      ghost.src=img.currentSrc||img.src; ghost.alt='';ghost.className='flying-cover';
-      document.body.append(ghost);
-      gsap.set(ghost,{left:b.left+scrollX,top:b.top+scrollY,width:b.width,height:b.height,transformOrigin:'0 0'});
-      flight=gsap.timeline({onComplete:()=>ghost.remove()})
-        .from(ghost,{x:a.left-b.left,y:a.top-b.top,scaleX:a.width/b.width,scaleY:a.height/b.height,
-          filter:'grayscale(1)',duration:.56,ease:'power3.inOut'})
-        .to(ghost,{clipPath:'inset(0 0 100% 0)',duration:.34,ease:'power2.inOut'},.44);
+      if(e.target.closest('[data-filter]')) ScrollTrigger.refresh();
     });
     let frame;
     const depth=()=>{
@@ -122,7 +106,7 @@
     }
     document.fonts.ready.then(()=>ScrollTrigger.refresh());
     return ()=>{
-      abort.abort();preload.disconnect();meter.remove();flight?.kill();$('.flying-cover')?.remove();cancelAnimationFrame(frame);
+      abort.abort();preload.disconnect();meter.remove();cancelAnimationFrame(frame);
       all('.project>a').forEach(el=>el.style.removeProperty('transform'));
       title.innerHTML=original;title.removeAttribute('aria-label');bio.textContent=text;
     };
