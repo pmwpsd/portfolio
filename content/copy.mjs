@@ -8,7 +8,7 @@ const de = {
   workLabel: 'Portfolio', work: 'Selected Work', all: 'Alle Projekte',
   performanceNote: 'Performance-Ad-Konzepte sind auf Anfrage verfügbar.',
   performanceAction: 'Arbeitsproben anfragen',
-  categories: { motion: 'Motion Design', video: 'Video Production', graphic: 'Graphic Design', digital: 'Webdesign', app: 'App Design', learning: 'E-Learning', ai: 'KI' },
+  categories: { motion: 'Motion Design', video: 'Video Production', graphic: 'Graphic Design', digital: 'Webdesign', app: 'App Design', learning: 'E-Learning', ai: 'KI', '3d': '3D' },
   placeholder: 'Platzhalter', view: 'Projekt ansehen',
   appScreen: 'Screenshot folgt', preview: 'Interaktive Vorschau öffnen',
   about: 'Über mich', aboutTitle: 'Gestaltung, die erklärt.',
