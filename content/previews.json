@@ -1,0 +1,511 @@
+{
+  "assets/hero-graphic-motion.webp": {
+    "width": 1536,
+    "height": 1024,
+    "hash": "515b2734c7c7",
+    "variants": {
+      "384": "assets/previews/515b2734c7c7-384.webp",
+      "800": "assets/previews/515b2734c7c7-800.webp",
+      "1200": "assets/previews/515b2734c7c7-1200.webp"
+    }
+  },
+  "assets/thieme-showreel.webp": {
+    "width": 1200,
+    "height": 675,
+    "hash": "310aa3b1ac34",
+    "variants": {}
+  },
+  "assets/photoshop-fantasy.webp": {
+    "width": 1440,
+    "height": 808,
+    "hash": "816226942764",
+    "variants": {
+      "384": "assets/previews/816226942764-384.webp",
+      "800": "assets/previews/816226942764-800.webp"
+    }
+  },
+  "assets/photoshop-treehouse.webp": {
+    "width": 1152,
+    "height": 1440,
+    "hash": "3b0507d7f1d3",
+    "variants": {
+      "384": "assets/previews/3b0507d7f1d3-384.webp",
+      "800": "assets/previews/3b0507d7f1d3-800.webp"
+    }
+  },
+  "assets/photoshop-treehouse-breakdown.webp": {
+    "width": 1152,
+    "height": 1440,
+    "hash": "68f4297bb094",
+    "variants": {
+      "384": "assets/previews/68f4297bb094-384.webp",
+      "800": "assets/previews/68f4297bb094-800.webp"
+    }
+  },
+  "assets/photoshop-forest-cat.webp": {
+    "width": 1152,
+    "height": 1440,
+    "hash": "cdc7ce5744ee",
+    "variants": {
+      "384": "assets/previews/cdc7ce5744ee-384.webp",
+      "800": "assets/previews/cdc7ce5744ee-800.webp"
+    }
+  },
+  "assets/photoshop-forest-cat-breakdown.webp": {
+    "width": 1152,
+    "height": 1440,
+    "hash": "4923f3ff4e0c",
+    "variants": {
+      "384": "assets/previews/4923f3ff4e0c-384.webp",
+      "800": "assets/previews/4923f3ff4e0c-800.webp"
+    }
+  },
+  "assets/photoshop-fantasy-cutout.webp": {
+    "width": 1440,
+    "height": 810,
+    "hash": "4e31b9051d15",
+    "variants": {
+      "384": "assets/previews/4e31b9051d15-384.webp",
+      "800": "assets/previews/4e31b9051d15-800.webp"
+    }
+  },
+  "assets/photoshop-fantasy-breakdown.webp": {
+    "width": 1152,
+    "height": 1440,
+    "hash": "3d263c340a9b",
+    "variants": {
+      "384": "assets/previews/3d263c340a9b-384.webp",
+      "800": "assets/previews/3d263c340a9b-800.webp"
+    }
+  },
+  "assets/lumivelo-warm.webp": {
+    "width": 691,
+    "height": 1536,
+    "hash": "6e23e1cab17c",
+    "variants": {
+      "384": "assets/previews/6e23e1cab17c-384.webp"
+    }
+  },
+  "assets/lumivelo-cool.webp": {
+    "width": 691,
+    "height": 1536,
+    "hash": "1956e4a6847e",
+    "variants": {
+      "384": "assets/previews/1956e4a6847e-384.webp"
+    }
+  },
+  "assets/lumivelo-icon.webp": {
+    "width": 512,
+    "height": 512,
+    "hash": "548dfdcd134b",
+    "variants": {}
+  },
+  "assets/lumivelo-cover.webp": {
+    "width": 1440,
+    "height": 720,
+    "hash": "6221e1ba4ac0",
+    "variants": {
+      "384": "assets/previews/6221e1ba4ac0-384.webp",
+      "800": "assets/previews/6221e1ba4ac0-800.webp"
+    }
+  },
+  "assets/who-else-question.webp": {
+    "width": 748,
+    "height": 1600,
+    "hash": "33f0de698ad5",
+    "variants": {
+      "384": "assets/previews/33f0de698ad5-384.webp"
+    }
+  },
+  "assets/who-else-result.webp": {
+    "width": 748,
+    "height": 1600,
+    "hash": "299a6927371e",
+    "variants": {
+      "384": "assets/previews/299a6927371e-384.webp"
+    }
+  },
+  "assets/who-else-icon.webp": {
+    "width": 512,
+    "height": 512,
+    "hash": "2edf7eae4560",
+    "variants": {}
+  },
+  "assets/who-else-cover.webp": {
+    "width": 1024,
+    "height": 500,
+    "hash": "1bb0c5a2786f",
+    "variants": {
+      "384": "assets/previews/1bb0c5a2786f-384.webp",
+      "800": "assets/previews/1bb0c5a2786f-800.webp"
+    }
+  },
+  "assets/papergo-start.webp": {
+    "width": 780,
+    "height": 1387,
+    "hash": "c6826ea45709",
+    "variants": {
+      "384": "assets/previews/c6826ea45709-384.webp"
+    }
+  },
+  "assets/papergo-unterstuetzung.webp": {
+    "width": 780,
+    "height": 1387,
+    "hash": "eed4fbe34bb9",
+    "variants": {
+      "384": "assets/previews/eed4fbe34bb9-384.webp"
+    }
+  },
+  "assets/papergo-bafoeg.webp": {
+    "width": 780,
+    "height": 1387,
+    "hash": "6358186f6cf0",
+    "variants": {
+      "384": "assets/previews/6358186f6cf0-384.webp"
+    }
+  },
+  "assets/papergo-empathy-map.webp": {
+    "width": 1470,
+    "height": 1040,
+    "hash": "48a0e30e3db3",
+    "variants": {
+      "384": "assets/previews/48a0e30e3db3-384.webp",
+      "800": "assets/previews/48a0e30e3db3-800.webp"
+    }
+  },
+  "assets/papergo-double-diamond.webp": {
+    "width": 1372,
+    "height": 1940,
+    "hash": "6fb8e3f15ac0",
+    "variants": {
+      "384": "assets/previews/6fb8e3f15ac0-384.webp",
+      "800": "assets/previews/6fb8e3f15ac0-800.webp"
+    }
+  },
+  "assets/papergo-anforderungen.webp": {
+    "width": 1067,
+    "height": 1077,
+    "hash": "f75a6d74c76b",
+    "variants": {
+      "384": "assets/previews/f75a6d74c76b-384.webp",
+      "800": "assets/previews/f75a6d74c76b-800.webp"
+    }
+  },
+  "assets/papergo-nutzungszyklus.webp": {
+    "width": 1473,
+    "height": 1040,
+    "hash": "d055336dd871",
+    "variants": {
+      "384": "assets/previews/d055336dd871-384.webp",
+      "800": "assets/previews/d055336dd871-800.webp"
+    }
+  },
+  "assets/papergo-persona-jasmin.webp": {
+    "width": 951,
+    "height": 994,
+    "hash": "4cad0c53cf78",
+    "variants": {
+      "384": "assets/previews/4cad0c53cf78-384.webp",
+      "800": "assets/previews/4cad0c53cf78-800.webp"
+    }
+  },
+  "assets/papergo-persona-felix.webp": {
+    "width": 1010,
+    "height": 1057,
+    "hash": "ac0b5bc75b03",
+    "variants": {
+      "384": "assets/previews/ac0b5bc75b03-384.webp",
+      "800": "assets/previews/ac0b5bc75b03-800.webp"
+    }
+  },
+  "assets/papergo-persona-andrea.webp": {
+    "width": 951,
+    "height": 994,
+    "hash": "e9637b2388d6",
+    "variants": {
+      "384": "assets/previews/e9637b2388d6-384.webp",
+      "800": "assets/previews/e9637b2388d6-800.webp"
+    }
+  },
+  "assets/papergo-persona-ekaterina.webp": {
+    "width": 1012,
+    "height": 1057,
+    "hash": "d1e5814cf05f",
+    "variants": {
+      "384": "assets/previews/d1e5814cf05f-384.webp",
+      "800": "assets/previews/d1e5814cf05f-800.webp"
+    }
+  },
+  "assets/ai-evolution.webp": {
+    "width": 1200,
+    "height": 675,
+    "hash": "af4f3c2202b7",
+    "variants": {}
+  },
+  "assets/leben-3s.webp": {
+    "width": 1080,
+    "height": 1920,
+    "hash": "f3da52700e74",
+    "variants": {
+      "384": "assets/previews/f3da52700e74-384.webp",
+      "800": "assets/previews/f3da52700e74-800.webp"
+    }
+  },
+  "assets/museum-zeichen.webp": {
+    "width": 1004,
+    "height": 650,
+    "hash": "b1eb46e5d7c2",
+    "variants": {
+      "384": "assets/previews/b1eb46e5d7c2-384.webp",
+      "800": "assets/previews/b1eb46e5d7c2-800.webp"
+    }
+  },
+  "assets/museum-visitenkarte.webp": {
+    "width": 1004,
+    "height": 650,
+    "hash": "dfae6bbfd89b",
+    "variants": {
+      "384": "assets/previews/dfae6bbfd89b-384.webp",
+      "800": "assets/previews/dfae6bbfd89b-800.webp"
+    }
+  },
+  "assets/museum-mindmap.webp": {
+    "width": 2200,
+    "height": 2107,
+    "hash": "ff64b65c7854",
+    "variants": {
+      "384": "assets/previews/ff64b65c7854-384.webp",
+      "800": "assets/previews/ff64b65c7854-800.webp",
+      "1200": "assets/previews/ff64b65c7854-1200.webp"
+    }
+  },
+  "assets/museum-skizzen.webp": {
+    "width": 2200,
+    "height": 1555,
+    "hash": "8f364f42018b",
+    "variants": {
+      "384": "assets/previews/8f364f42018b-384.webp",
+      "800": "assets/previews/8f364f42018b-800.webp",
+      "1200": "assets/previews/8f364f42018b-1200.webp"
+    }
+  },
+  "assets/museum-moodboard.webp": {
+    "width": 2400,
+    "height": 1714,
+    "hash": "134207124502",
+    "variants": {
+      "384": "assets/previews/134207124502-384.webp",
+      "800": "assets/previews/134207124502-800.webp",
+      "1200": "assets/previews/134207124502-1200.webp"
+    }
+  },
+  "assets/museum-farbwelt.webp": {
+    "width": 2400,
+    "height": 1697,
+    "hash": "c6d38a09a5ba",
+    "variants": {
+      "384": "assets/previews/c6d38a09a5ba-384.webp",
+      "800": "assets/previews/c6d38a09a5ba-800.webp",
+      "1200": "assets/previews/c6d38a09a5ba-1200.webp"
+    }
+  },
+  "assets/peru-webdesign-desktop.webp": {
+    "width": 2600,
+    "height": 1838,
+    "hash": "f1c978273aee",
+    "variants": {
+      "384": "assets/previews/f1c978273aee-384.webp",
+      "800": "assets/previews/f1c978273aee-800.webp",
+      "1200": "assets/previews/f1c978273aee-1200.webp"
+    }
+  },
+  "assets/peru-webdesign-mobil.webp": {
+    "width": 2600,
+    "height": 1838,
+    "hash": "3688fc312ebc",
+    "variants": {
+      "384": "assets/previews/3688fc312ebc-384.webp",
+      "800": "assets/previews/3688fc312ebc-800.webp",
+      "1200": "assets/previews/3688fc312ebc-1200.webp"
+    }
+  },
+  "assets/peru-webdesign-zielgruppe.webp": {
+    "width": 2600,
+    "height": 1838,
+    "hash": "18fd3fcaf557",
+    "variants": {
+      "384": "assets/previews/18fd3fcaf557-384.webp",
+      "800": "assets/previews/18fd3fcaf557-800.webp",
+      "1200": "assets/previews/18fd3fcaf557-1200.webp"
+    }
+  },
+  "assets/peru-webdesign-moodboard.webp": {
+    "width": 2600,
+    "height": 1838,
+    "hash": "61ce8db8e24d",
+    "variants": {
+      "384": "assets/previews/61ce8db8e24d-384.webp",
+      "800": "assets/previews/61ce8db8e24d-800.webp",
+      "1200": "assets/previews/61ce8db8e24d-1200.webp"
+    }
+  },
+  "assets/peru-webdesign-styleguide.webp": {
+    "width": 2600,
+    "height": 1838,
+    "hash": "2ef7a35d7a63",
+    "variants": {
+      "384": "assets/previews/2ef7a35d7a63-384.webp",
+      "800": "assets/previews/2ef7a35d7a63-800.webp",
+      "1200": "assets/previews/2ef7a35d7a63-1200.webp"
+    }
+  },
+  "assets/peru-webdesign-wireframes-desktop.webp": {
+    "width": 2600,
+    "height": 1838,
+    "hash": "8895f78788df",
+    "variants": {
+      "384": "assets/previews/8895f78788df-384.webp",
+      "800": "assets/previews/8895f78788df-800.webp",
+      "1200": "assets/previews/8895f78788df-1200.webp"
+    }
+  },
+  "assets/peru-webdesign-wireframes-mobil.webp": {
+    "width": 2600,
+    "height": 1838,
+    "hash": "611a2e68b972",
+    "variants": {
+      "384": "assets/previews/611a2e68b972-384.webp",
+      "800": "assets/previews/611a2e68b972-800.webp",
+      "1200": "assets/previews/611a2e68b972-1200.webp"
+    }
+  },
+  "assets/cafe-morgenrot-aufmacher.webp": {
+    "width": 2400,
+    "height": 1697,
+    "hash": "8e611fe9721e",
+    "variants": {
+      "384": "assets/previews/8e611fe9721e-384.webp",
+      "800": "assets/previews/8e611fe9721e-800.webp",
+      "1200": "assets/previews/8e611fe9721e-1200.webp"
+    }
+  },
+  "assets/cafe-morgenrot-recherche.webp": {
+    "width": 2400,
+    "height": 1350,
+    "hash": "63ed303adf01",
+    "variants": {
+      "384": "assets/previews/63ed303adf01-384.webp",
+      "800": "assets/previews/63ed303adf01-800.webp",
+      "1200": "assets/previews/63ed303adf01-1200.webp"
+    }
+  },
+  "assets/cafe-morgenrot-folgeseiten.webp": {
+    "width": 2400,
+    "height": 1697,
+    "hash": "bfee4eb9c6eb",
+    "variants": {
+      "384": "assets/previews/bfee4eb9c6eb-384.webp",
+      "800": "assets/previews/bfee4eb9c6eb-800.webp",
+      "1200": "assets/previews/bfee4eb9c6eb-1200.webp"
+    }
+  },
+  "assets/cafe-morgenrot-social-foto.webp": {
+    "width": 1080,
+    "height": 1832,
+    "hash": "f30a33bf0702",
+    "variants": {
+      "384": "assets/previews/f30a33bf0702-384.webp",
+      "800": "assets/previews/f30a33bf0702-800.webp"
+    }
+  },
+  "assets/cafe-morgenrot-social-layout.webp": {
+    "width": 1080,
+    "height": 1832,
+    "hash": "cbc50a31fa2c",
+    "variants": {
+      "384": "assets/previews/cbc50a31fa2c-384.webp",
+      "800": "assets/previews/cbc50a31fa2c-800.webp"
+    }
+  },
+  "assets/villa-oliveto-flaschen-olivgruen.webp": {
+    "width": 2200,
+    "height": 1815,
+    "hash": "853a76c1e50a",
+    "variants": {
+      "384": "assets/previews/853a76c1e50a-384.webp",
+      "800": "assets/previews/853a76c1e50a-800.webp",
+      "1200": "assets/previews/853a76c1e50a-1200.webp"
+    }
+  },
+  "assets/villa-oliveto-startseite.webp": {
+    "width": 2200,
+    "height": 2625,
+    "hash": "05f33d25e6ba",
+    "variants": {
+      "384": "assets/previews/05f33d25e6ba-384.webp",
+      "800": "assets/previews/05f33d25e6ba-800.webp",
+      "1200": "assets/previews/05f33d25e6ba-1200.webp"
+    }
+  },
+  "assets/villa-oliveto-rezepte.webp": {
+    "width": 2179,
+    "height": 3300,
+    "hash": "bfc51557c53c",
+    "variants": {
+      "384": "assets/previews/bfc51557c53c-384.webp",
+      "800": "assets/previews/bfc51557c53c-800.webp",
+      "1200": "assets/previews/bfc51557c53c-1200.webp"
+    }
+  },
+  "assets/villa-oliveto-flaschen-schwarz.webp": {
+    "width": 1353,
+    "height": 1275,
+    "hash": "a3a48c3a45ab",
+    "variants": {
+      "384": "assets/previews/a3a48c3a45ab-384.webp",
+      "800": "assets/previews/a3a48c3a45ab-800.webp"
+    }
+  },
+  "assets/villa-oliveto-moodboard.webp": {
+    "width": 2200,
+    "height": 1398,
+    "hash": "5bc87f752418",
+    "variants": {
+      "384": "assets/previews/5bc87f752418-384.webp",
+      "800": "assets/previews/5bc87f752418-800.webp",
+      "1200": "assets/previews/5bc87f752418-1200.webp"
+    }
+  },
+  "assets/rift-splash.webp": {
+    "width": 1080,
+    "height": 1920,
+    "hash": "0d66616742b7",
+    "variants": {
+      "384": "assets/previews/0d66616742b7-384.webp",
+      "800": "assets/previews/0d66616742b7-800.webp"
+    }
+  },
+  "assets/gaming-pc.jpg": {
+    "width": 640,
+    "height": 480,
+    "hash": "b9bc3ad09353",
+    "variants": {
+      "384": "assets/previews/b9bc3ad09353-384.webp"
+    }
+  },
+  "assets/pascal-wagner-portrait.webp": {
+    "width": 950,
+    "height": 950,
+    "hash": "b987d056b8a7",
+    "variants": {
+      "384": "assets/previews/b987d056b8a7-384.webp",
+      "800": "assets/previews/b987d056b8a7-800.webp"
+    }
+  },
+  "assets/showreel.webp": {
+    "width": 1200,
+    "height": 675,
+    "hash": "225295b85cde",
+    "variants": {}
+  }
+}

@@ -2,6 +2,41 @@ const work = document.querySelector('#work');
 if (work) {
   const grid = work.querySelector('.projects');
   const cards = [...grid.children];
+  const revealImage = box => {
+    const template = box.querySelector('template');
+    if (template) template.replaceWith(template.content);
+  };
+  const nearby = 'IntersectionObserver' in window && new IntersectionObserver(entries => {
+    for (const entry of entries) if (entry.isIntersecting) {
+      revealImage(entry.target);
+      nearby.unobserve(entry.target);
+    }
+  }, {rootMargin:'500px 0px'});
+  work.querySelectorAll('template').forEach(template => {
+    if (nearby) nearby.observe(template.parentElement);
+    else revealImage(template.parentElement);
+  });
+  // Warm only the same-origin HTML after deliberate interest, never the player.
+  const prefetched = new Set();
+  for (const link of grid.querySelectorAll('.project > a')) {
+    let timer;
+    function schedule() {
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        const net = navigator.connection;
+        if (net?.saveData || /2g/.test(net?.effectiveType) || link.origin !== location.origin ||
+            prefetched.has(link.href) || location.protocol === 'file:') return;
+        const hint = document.createElement('link');
+        hint.rel = 'prefetch';
+        hint.href = link.href;
+        document.head.append(hint);
+        prefetched.add(link.href);
+      }, 160);
+    }
+    link.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') schedule(); });
+    link.addEventListener('focus', schedule);
+    for (const event of ['pointerleave','blur','click']) link.addEventListener(event,()=>clearTimeout(timer));
+  }
   const buttons = [...work.querySelectorAll('[data-filter]')];
   const steps = work.querySelectorAll('.step');
   const status = work.querySelector('#filter-status');
@@ -19,6 +54,9 @@ if (work) {
     steps.forEach(step => step.hidden = grid.scrollWidth <= grid.clientWidth + 1);
   }
   function move(dir) {
+    const index = Math.round(grid.scrollLeft / stride());
+    const columns = grid.clientWidth > stride() ? 2 : 1;
+    revealImage(items[dir > 0 ? (index + columns) % items.length : (index + items.length - 1) % items.length]);
     const max = grid.scrollWidth - grid.clientWidth;
     const left = dir > 0 && grid.scrollLeft >= max-1 ? 0 :
       dir < 0 && grid.scrollLeft <= 1 ? max : grid.scrollLeft + dir * stride();
@@ -35,6 +73,7 @@ if (work) {
       card.hidden = key !== 'all' && !card.dataset.categories.split(' ').includes(key);
     });
     items = cards.filter(card=>!card.hidden);
+    items.slice(0,2).forEach(revealImage);
     grid.classList.toggle('single',items.length===1);
     grid.scrollLeft = 0;
     update();

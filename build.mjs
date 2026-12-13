@@ -10,6 +10,10 @@ const assetVersion = async name => createHash('sha256')
 const [stylesVersion, scriptVersion] = await Promise.all(['style.css', 'site.js'].map(assetVersion));
 const json = async name => JSON.parse(await readFile(join(root, 'content', name + '.json'), 'utf8'));
 const profile = await json('profile');
+const previews = await json('previews');
+for (const [path, meta] of Object.entries(previews)) {
+  if (await assetVersion(path.slice(7)).catch(() => '') !== meta.hash) delete previews[path];
+}
 const contactEmail = process.env.PORTFOLIO_EMAIL?.trim() || (await readFile(join(root, 'content', '.email.local'), 'utf8')
   .catch(error => {
     if (error.code !== 'ENOENT') throw error;
@@ -64,15 +68,28 @@ for (const lang of languages) {
     const home = href(urlFor(lang));
     const a = href('assets/');
     const contact = contactEmail ? `<button class="email-reveal" type="button" data-contact-email="${Buffer.from(contactEmail, 'utf8').toString('base64')}" hidden>${t.revealEmail}</button><noscript>${t.emailNeedsScript}</noscript>` : '';
-    const image = (path, alt = '') => '<img loading="lazy" decoding="async" src="' + href(path) + '" alt="' + tr(alt) + '">';
+    const image = (path, alt = '', sizes = '(max-width:700px) 94vw, min(46vw, 655px)', hero = false) => {
+      const meta = previews[path];
+      let attrs = hero ? 'class="hero-art" fetchpriority="high"' : 'loading="lazy"';
+      if (meta) {
+        attrs += ` width="${meta.width}" height="${meta.height}"`;
+        if (Object.keys(meta.variants).length) {
+          const sources = {...meta.variants, [meta.width]:path};
+          const set = Object.entries(sources).map(([w,file])=>href(file)+' '+w+'w').join(', ');
+          attrs += ` srcset="${set}" sizes="${sizes}"`;
+        }
+      }
+      return '<img '+attrs+' decoding="async" src="' + href(path) + '" alt="' + tr(alt) + '">';
+    };
     const phone = p => '<div class="phone"' + (p.screenshot ? '' : ' aria-hidden="true"') +
       '><div class="phone-screen">' + (p.screenshot ? image(p.screenshot, p.screenshotAlt) :
         '<span>' + t.appScreen + '</span>') + '</div></div>';
+    const deferred = markup => `<template>${markup}</template><noscript>${markup}</noscript>`;
     const card = p => `
       <article class="project" data-categories="${esc(p.categories.join(' '))}">
         <a href="${href(urlFor(lang, 'projekte/' + p.slug + '/'))}">
           <div class="project-image ${p.categories.includes('app') ? 'app-image' : ''}">
-            ${p.cover ? image(p.cover, p.coverAlt) : p.categories.includes('app') ? phone(p) : ''}
+            ${p.cover ? deferred(image(p.cover, p.coverAlt)) : p.categories.includes('app') ? phone(p) : ''}
             ${p.placeholder ? '<span class="placeholder">' + t.placeholder + '</span>' : ''}
           </div>
           <div class="project-info"><div><p class="project-tags">${esc(tags(p))}</p><h3>${titleOf(p)}</h3></div><span class="project-arrow" aria-hidden="true">↗</span></div>
@@ -85,7 +102,7 @@ for (const lang of languages) {
         if (url.origin !== 'https://www.linkedin.com') throw new Error('Invalid LinkedIn video URL');
         return '<a class="button secondary" href="' + esc(url.href) + '">' + t.watchLinkedIn + ' ' + arrow + '</a>';
       }
-      const poster = v.poster ? ' poster="' + href(v.poster) + '"' : '';
+      const poster = v.poster ? ' poster="' + href(previews[v.poster]?.variants[800] || v.poster) + '"' : '';
       if (v.type === 'local') {
         return '<video controls playsinline preload="none"' + (v.format === 'portrait' ? ' class="portrait-video"' : '') + poster + ' src="' + href(v.src) + '">' +
           (v.captions ? '<track kind="captions" src="' + href(v.captions) + '" srclang="' + lang + '">' : '') + '</video>';
@@ -102,7 +119,7 @@ for (const lang of languages) {
         <button type="button" class="button secondary video-stop" hidden>${t.stop}</button>
         <a class="video-original" href="${esc(original)}">${t.watchOriginal} · ${provider} ${arrow}</a></div>
         <button type="button" class="video-play" aria-label="${t.playExternal} · ${provider}">
-          ${v.poster ? image(v.poster) : ''}<span class="video-play-icon" aria-hidden="true"></span>
+          ${v.poster ? image(v.poster,'',v.format==='portrait'?'min(94vw,380px)':'min(94vw,1330px)') : ''}<span class="video-play-icon" aria-hidden="true"></span>
         </button></div>`;
     }
     const nav = `<header class="site-header frame"><a class="brand" href="${home}" aria-label="${esc(profile.name)}"><span class="brand-mark">${esc(initials)}<span>.</span></span></a>
@@ -124,7 +141,7 @@ for (const lang of languages) {
         return `<figure>
           <figcaption><${headingLevel} id="${id}-title">${tr(item.title)}</${headingLevel}><p>${tr(item.description)}</p></figcaption>
           <a href="${href(item.src)}" aria-labelledby="${id}-title ${id}-open">
-            ${image(item.src)}<span id="${id}-open">${t.openModel} ${arrow}</span>
+            ${image(item.src,'','(max-width:700px) 86vw, min(43vw,435px)')}<span id="${id}-open">${t.openModel} ${arrow}</span>
           </a>
         </figure>`;
       }).join('')}</div>`;
@@ -137,7 +154,7 @@ for (const lang of languages) {
         <p class="lede">${tr(p.description)}</p>
         ${p.preview ? '<a class="button secondary" href="' + esc(p.preview) + '">' + (p.previewLabel ? tr(p.previewLabel) : t.preview) + ' ' + arrow + '</a>' : ''}
         ${p.placeholder ? '<p class="kicker">' + t.placeholder + '</p>' : ''}
-        ${showCover || showPhone ? '<div class="project-image detail-image ' + (showPhone ? 'app-image' : '') + '">' + (showCover ? image(p.cover, p.coverAlt) : phone(p)) + '</div>' : ''}
+        ${showCover || showPhone ? '<div class="project-image detail-image ' + (showPhone ? 'app-image' : '') + '">' + (showCover ? image(p.cover, p.coverAlt,'min(94vw,960px)') : phone(p)) + '</div>' : ''}
         ${facts ? '<dl class="facts">' + facts + '</dl>' : ''}
         ${['brief','approach','process','outcome'].map(key => local(p[key], lang) ? '<section><h2>' + t.fields[key] + '</h2><p>' + tr(p[key]) + '</p></section>' : '').join('')}
         ${video(p.video)}
@@ -147,7 +164,7 @@ for (const lang of languages) {
           ${p.personas?.length ? `<h3 class="model-subtitle">${t.personas}</h3>${designFigures(p.personas, 'persona', 'h4')}` : ''}
         </section>` : ''}
         ${p.gallery?.length ? '<div class="gallery">' + p.gallery.map(item => {
-          const picture = image(item.src, item.alt);
+          const picture = image(item.src, item.alt, '(max-width:700px) 94vw, min(46vw,470px)');
           const media = item.fullSize ? '<a class="gallery-full-size" href="' + href(item.src) + '">' +
             picture + '<span>' + t.openModel + ' ' + arrow + '</span></a>' : picture;
           return '<figure>' + media + (item.caption ? '<figcaption>' + tr(item.caption) + '</figcaption>' : '') + '</figure>';
@@ -167,7 +184,7 @@ for (const lang of languages) {
     } else {
       body = `
       <section class="hero" aria-labelledby="hero-title">
-        <img class="hero-art" src="${a}hero-graphic-motion.webp" alt="" fetchpriority="high" decoding="async">
+        ${image('assets/hero-graphic-motion.webp','','max(100vw,795px)',true)}
         <div class="frame hero-content">
           <p class="kicker location">${lang === 'de' ? 'Großraum Stuttgart' : 'Stuttgart region'}</p>
           <h1 id="hero-title">
@@ -189,7 +206,7 @@ for (const lang of languages) {
         ${categories.slice(1).map(([key,label]) => {
           const items = projects.filter(p=>p.categories.includes(key));
           const sample = items.find(p=>p.slug===({graphic:'photoshop-bildkompositionen',video:'leben',digital:'peru-dschungel-tour','3d':'gaming-pc',ai:'rift',app:'lumivelo'})[key]) || items.find(p=>p.cover);
-          return '<button data-filter="'+key+'" aria-pressed="false">'+(sample ? image(sample.cover) : '')+'<span>'+label+'</span><small aria-hidden="true">'+String(items.length).padStart(2,'0')+'</small></button>';
+          return '<button data-filter="'+key+'" aria-pressed="false">'+(sample ? deferred(image(sample.cover,'','(max-width:700px) 45vw, min(31vw,435px)')) : '')+'<span>'+label+'</span><small aria-hidden="true">'+String(items.length).padStart(2,'0')+'</small></button>';
         }).join('')}
       </div>
       <div class="reel" role="region" aria-label="${t.work}">
