@@ -74,7 +74,10 @@ h2{font-size:clamp(38px,4.7vw,68px);font-weight:600;margin-bottom:22px}
 .carousel::-webkit-scrollbar{display:none}
 .carousel .project{flex:0 0 calc(50% - 10px);scroll-snap-align:start}
 .carousel a:focus-visible{outline-offset:-3px}
-.step{position:absolute;top:42%;transform:translateY(-50%);width:44px;height:44px;font-size:23px;z-index:1;padding:0}
+/* Half the 16:10 thumbnail height, based on the two columns and 20px gap. */
+.step{position:absolute;top:0;margin-top:calc((50% - 10px) * .3125);transform:translateY(-50%);display:grid;place-items:center;width:44px;height:44px;z-index:1;padding:0}
+.step svg{display:block;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.prev svg{transform:rotate(180deg)}
 .prev{left:-51px}.next{right:-51px}
 #filter-status{font:13px var(--mono);color:var(--muted);text-align:center;margin:20px 0}
 @media(max-width:1100px){
@@ -176,9 +179,9 @@ h2{font-size:clamp(38px,4.7vw,68px);font-weight:600;margin-bottom:22px}
   .filters button{min-height:88px;font-size:clamp(15px,4vw,20px)}
   .carousel .project{flex-basis:100%}
   .reel{margin:0}
-  .step{top:auto;bottom:-52px;transform:none}
+  .step{top:100%;margin-top:8px;transform:none}
   .prev{left:0}.next{right:0}
-  #filter-status{margin:22px 0 36px}
+  #filter-status{margin:8px 0 16px;line-height:44px}
   .frame{width:calc(100% - 36px)}
   .site-header{height:65px;grid-template-columns:auto 1fr auto;gap:14px}
   .site-header nav{justify-content:center;gap:clamp(8px,3vw,18px);font-size:12px}

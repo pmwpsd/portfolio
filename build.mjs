@@ -193,9 +193,9 @@ for (const lang of languages) {
         }).join('')}
       </div>
       <div class="reel" role="region" aria-label="${t.work}">
-        <button hidden class="step prev" aria-label="${lang==='de'?'Vorheriges Projekt':'Previous project'}" aria-controls="project-grid">←</button>
+        <button hidden class="step prev" aria-label="${lang==='de'?'Vorheriges Projekt':'Previous project'}" aria-controls="project-grid"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
         <div class="projects" id="project-grid">${projects.map(p => card(p)).join('')}</div>
-        <button hidden class="step next" aria-label="${lang==='de'?'Nächstes Projekt':'Next project'}" aria-controls="project-grid">→</button>
+        <button hidden class="step next" aria-label="${lang==='de'?'Nächstes Projekt':'Next project'}" aria-controls="project-grid"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
       </div>
       <p role="status" id="filter-status"></p>
         <p class="work-note">${t.performanceNote} <a href="#contact">${t.performanceAction} ${arrow}</a></p>
