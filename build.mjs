@@ -207,7 +207,7 @@ for (const lang of languages) {
         ${categories.slice(1).map(([key,label]) => {
           const items = projects.filter(p=>p.categories.includes(key));
           const sample = items.find(p=>p.slug===({graphic:'photoshop-bildkompositionen',video:'leben',digital:'peru-dschungel-tour','3d':'gaming-pc',ai:'rift',app:'lumivelo'})[key]) || items.find(p=>p.cover);
-          return '<button data-filter="'+key+'" aria-pressed="false">'+(sample ? deferred(image(sample.cover,'','(max-width:700px) 45vw, min(31vw,435px)')) : '')+'<span>'+label+'</span><small aria-hidden="true">'+String(items.length).padStart(2,'0')+'</small></button>';
+          return '<button data-filter="'+key+'" aria-pressed="false">'+(sample ? '<span class="tile-art">'+deferred(image(sample.cover,'','(max-width:700px) 45vw, min(31vw,435px)'))+'</span>' : '')+'<span>'+label+'</span><small aria-hidden="true">'+String(items.length).padStart(2,'0')+'</small></button>';
         }).join('')}
       </div>
       <div class="reel" role="region" aria-label="${t.work}">
