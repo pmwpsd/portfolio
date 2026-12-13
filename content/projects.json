@@ -951,5 +951,33 @@
       "id": "WiM1J0_UkgE",
       "poster": "assets/gaming-pc.jpg"
     }
+  },
+  {
+    "slug": "portfolio-website",
+    "title": {"de": "Meine Portfolio-Website", "en": "My Portfolio Website"},
+    "categories": ["digital"],
+    "order": 27,
+    "visible": true,
+    "cover": "assets/portfolio-desktop.jpg",
+    "coverAlt": {"de": "Startseite mit dem Schriftzug Mediendesign und einer geometrischen Grafik", "en": "Homepage with large typography and a geometric graphic"},
+    "description": {
+      "de": "Wie zeige ich in einer Bewerbung genau die Arbeiten, die zur Stelle passen? Für mein zweisprachiges Portfolio habe ich eine Startseite gestaltet, auf der Besucher direkt zwischen acht Fachgebieten wechseln können.",
+      "en": "How can I highlight the work most relevant to each job application? I designed my bilingual portfolio around a homepage where visitors can switch between eight disciplines."
+    },
+    "role": {"de": "Konzeption, Gestaltung und Umsetzung mit Codex", "en": "Concept, design and development with Codex"},
+    "software": ["Codex", "GSAP", "ScrollTrigger", "GitHub Pages"],
+    "approach": {
+      "de": "Auf dem dunklen Hintergrund setzen große Schrift und sandfarbene Akzente den Rahmen für die Projekte. Beim Scrollen lösen sich die Buchstaben im Banner voneinander und das Showreel rückt in den Vordergrund. Wer direkt zu den Arbeiten möchte, gelangt mit einem Klick zur Projektauswahl.",
+      "en": "Large type and sand-colored accents frame the work against a dark background. As visitors scroll, the letters in the banner drift apart and the showreel comes into focus. A shortcut takes visitors straight to the project selection."
+    },
+    "process": {
+      "de": "Für das Karussell habe ich zwei Ansichten entwickelt. Am Desktop stehen zwei Arbeiten nebeneinander, auf dem Smartphone lässt sich mit einer Wischbewegung durch einzelne Projekte blättern. Die Website lädt Bilder passend zur Bildschirmgröße und berücksichtigt die Systemeinstellung für reduzierte Bewegung.",
+      "en": "The carousel shows two projects side by side on desktop and a single swipeable project on mobile. Images adapt to the screen size, and the site respects the system preference for reduced motion."
+    },
+    "gallery": [
+      {"src":"assets/portfolio-desktop.jpg","alt":{"de":"Startseite des Portfolios am Desktop","en":"Portfolio homepage on desktop"},"caption":{"de":"Desktopansicht","en":"Desktop view"},"fullSize":true},
+      {"src":"assets/portfolio-mobil.jpg","alt":{"de":"Startseite mit mobiler Navigation","en":"Homepage with mobile navigation"},"caption":{"de":"Mobile Ansicht","en":"Mobile view"},"fullSize":true},
+      {"src":"assets/portfolio-auswahl.jpg","alt":{"de":"Acht Kategorien über dem Projektkarussell","en":"Eight categories above the project carousel"},"caption":{"de":"Projektauswahl","en":"Project selection"},"fullSize":true}
+    ]
   }
 ]
