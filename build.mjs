@@ -9,6 +9,7 @@ const assetVersion = async name => createHash('sha256')
   .update(await readFile(join(root, 'assets', name))).digest('hex').slice(0, 12);
 const [stylesVersion, scriptVersion] = await Promise.all(['style.css', 'site.js'].map(assetVersion));
 const json = async name => JSON.parse(await readFile(join(root, 'content', name + '.json'), 'utf8'));
+const motionScripts = await Promise.all(['gsap.min.js','ScrollTrigger.min.js','studio.js'].map(async name => name+'?v='+await assetVersion(name)));
 const profile = await json('profile');
 const previews = await json('previews');
 for (const [path, meta] of Object.entries(previews)) {
@@ -231,7 +232,7 @@ for (const lang of languages) {
     const html = `<!doctype html>
 <html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101110"><title>${documentTitle}</title>
 <meta name="description" content="${description}"><meta property="og:title" content="${documentTitle}"><meta property="og:description" content="${description}">
-${canonical}${alternates}<link rel="stylesheet" href="${a}style.css?v=${stylesVersion}"><script defer src="${a}site.js?v=${scriptVersion}"></script></head>
+${canonical}${alternates}<link rel="stylesheet" href="${a}style.css?v=${stylesVersion}"><script defer src="${a}site.js?v=${scriptVersion}"></script>${route.path === "" ? motionScripts.map(file=>'<script defer src="'+a+file+'"></script>').join("") : ""}</head>
 <body><a class="skip" href="#main">${t.skip}</a>${nav}<main id="main">${body}</main>${footer}</body></html>`;
     await mkdir(join(output, current), { recursive: true });
     await writeFile(join(output, current, 'index.html'), html);
