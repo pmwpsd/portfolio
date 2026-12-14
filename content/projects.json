@@ -148,11 +148,6 @@
   },
   {
     "slug": "lumivelo",
-    "preview": "https://play.google.com/store/apps/details?id=com.lumivelo.app",
-    "previewLabel": {
-      "de": "App bei Google Play ansehen",
-      "en": "View app on Google Play"
-    },
     "title": "Lumivelo",
     "categories": [
       "app",
@@ -217,6 +212,11 @@
       }
     ],
     "video": null,
+    "preview": "https://play.google.com/store/apps/details?id=com.lumivelo.app",
+    "previewLabel": {
+      "de": "App bei Google Play ansehen",
+      "en": "View app on Google Play"
+    },
     "cover": "assets/lumivelo-cover.webp",
     "coverAlt": {
       "de": "Lumivelo-Schriftzug zwischen leuchtenden Farbflächen.",
