@@ -1,5 +1,21 @@
 [
   {
+    "slug": "noel",
+    "title": { "de": "NOEL | 3D-Werbespot", "en": "NOEL | 3D Concept Ad" },
+    "categories": ["ai", "3d"],
+    "order": 12.5,
+    "visible": true,
+    "cover": "assets/noel-cover.webp",
+    "coverAlt": { "de": "Goldener NOEL-Schriftzug auf schwarzem Glas", "en": "Gold NOEL lettering on black glass" },
+    "description": {
+      "de": "Für den Konzeptspot zu NOEL Eau de Parfum habe ich mit Codex und Blender einen schwarzen Flakon in goldenem Licht inszeniert. Das Making-of zeigt, wie aus dem untexturierten 3D-Modell durch Animation, Materialien, Licht und Wasserreflexionen die fertige Szene entstand.",
+      "en": "I used Codex and Blender to light a black perfume bottle in gold for this NOEL Eau de Parfum concept ad. The making-of follows the process from an untextured 3D model to the final animation, with materials, lighting and reflections on water."
+    },
+    "software": ["Blender", "Codex"],
+    "video": { "type": "youtube", "id": "e3NUn6n_nys", "format": "portrait", "poster": "assets/noel-spot.webp" },
+    "makingOf": { "type": "youtube", "id": "FHLuSux2QOc", "format": "portrait", "poster": "assets/noel-making.webp" }
+  },
+  {
     "slug": "thieme-showreel",
     "title": "Thieme Showreel",
     "categories": [

@@ -158,7 +158,10 @@ for (const lang of languages) {
         ${showCover || showPhone ? '<div class="project-image detail-image ' + (showPhone ? 'app-image' : '') + '">' + (showCover ? image(p.cover, p.coverAlt,'min(94vw,960px)') : phone(p)) + '</div>' : ''}
         ${facts ? '<dl class="facts">' + facts + '</dl>' : ''}
         ${['brief','approach','process','outcome'].map(key => local(p[key], lang) ? '<section><h2>' + t.fields[key] + '</h2><p>' + tr(p[key]) + '</p></section>' : '').join('')}
-        ${video(p.video)}
+        ${p.makingOf ? `<div class="video-pair">
+          <section><h2>${lang === 'de' ? 'Werbespot' : 'Commercial'}</h2>${video(p.video)}</section>
+          <section><h2>${lang === 'de' ? 'Making-of' : 'Making of'}</h2>${video(p.makingOf)}</section>
+        </div>` : video(p.video)}
         ${p.models?.length || p.personas?.length ? `<section class="project-models">
           <h2>${t.fields.process}</h2>
           ${p.models?.length ? designFigures(p.models, 'model', 'h3') : ''}
