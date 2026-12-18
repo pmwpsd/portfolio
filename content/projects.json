@@ -11,6 +11,8 @@
       "de": "Für den Konzeptspot zu NOEL Eau de Parfum habe ich mit Codex und Blender einen schwarzen Flakon in goldenem Licht inszeniert. Das Making-of zeigt, wie aus dem untexturierten 3D-Modell durch Animation, Materialien, Licht und Wasserreflexionen die fertige Szene entstand.",
       "en": "I used Codex and Blender to light a black perfume bottle in gold for this NOEL Eau de Parfum concept ad. The making-of follows the process from an untextured 3D model to the final animation, with materials, lighting and reflections on water."
     },
+    "role": {"de":"Konzept und Bildregie mit Codex und Blender","en":"Concept and visual direction with Codex and Blender"},
+    "approach": {"de":"Wie lässt sich schwarzes Glas vor einem dunklen Hintergrund zeigen? Schmale goldene Reflexe zeichnen die Kanten nach. Zuerst sieht man den Verschluss und die Schrift aus der Nähe. Erst nach dem Sprühstoß ist der ganze Flakon zu sehen.","en":"How do you show black glass against a dark background? Narrow gold reflections trace the edges. Close-ups introduce the cap and lettering before a burst of mist reveals the full bottle."},
     "software": ["Blender", "Codex"],
     "video": { "type": "youtube", "id": "e3NUn6n_nys", "format": "portrait", "poster": "assets/noel-spot.webp" },
     "makingOf": { "type": "youtube", "id": "FHLuSux2QOc", "format": "portrait", "poster": "assets/noel-making.webp" }
@@ -39,6 +41,7 @@
       "de": "Mediendesign für Videoprojekte im Verlag",
       "en": "Media design for video projects at the publishing house"
     },
+    "approach": {"de":"Bei den medizinischen Lernvideos lenken Bewegung und Farbe den Blick auf einzelne Körperregionen. Die Reihenfolge der Animationen gibt vor, welche Details die Zuschauer zuerst erfassen.","en":"In the medical learning videos, motion and colour guide attention to specific parts of the body. The sequence of animations determines which details viewers see first."},
     "software": [
       "After Effects"
     ]
@@ -473,6 +476,7 @@
       "id": "Fn8aeJ9JvSo",
       "poster": "assets/ai-evolution.webp"
     },
+    "role": {"de":"Videoschnitt und Postproduktion","en":"Video editing and post-production"},
     "software": [
       "After Effects",
       "Premiere Pro"
@@ -498,6 +502,7 @@
       "format": "portrait",
       "poster": "assets/leben-3s.webp"
     },
+    "role": {"de":"Videoschnitt und Postproduktion","en":"Video editing and post-production"},
     "software": [
       "After Effects",
       "Premiere Pro"
@@ -930,6 +935,8 @@
       "de": "Für die fiktive Getränkemarke RIFT entstand eine 3D-Szene im Hochformat. Anhand meiner Prompts übernahm GPT Astra 6.3 die gesamte Modellierung und Animation in Blender. Auch das Rendering erfolgte in Blender.",
       "en": "RIFT is a fictional beverage brand featured in this vertical 3D scene. Working from my prompts, GPT Astra 6.3 handled all the modeling and animation in Blender. The scene was also rendered in Blender."
     },
+    "role": {"de":"Konzept, Prompts und Auswahl der Einstellungen","en":"Concept, prompting and shot selection"},
+    "approach": {"de":"Im Hochformat folgt der Blick der Bewegung des Wassers nach oben. Zum Schluss bleibt die Form der Dose gleich, während Farbe und Muster wechseln. So lassen sich die Sorten auch ohne Sprechertext unterscheiden.","en":"The vertical frame draws the eye up with the splash. In the closing sequence the can stays in place while colours and patterns change, distinguishing the flavours without a voice-over."},
     "software": [
       "Blender",
       "GPT Astra 6.3"
@@ -962,6 +969,8 @@
       "de": "Die 3D-Animation zeigt die Bauteile eines Gaming-PCs und erklärt ihre Funktionen. Sie entstand mit Codex und Blender und wurde mit Cycles gerendert.",
       "en": "This 3D animation shows the components of a gaming PC and explains their functions. It was created with Codex and Blender and rendered in Cycles."
     },
+    "role": {"de":"Konzept und 3D-Visualisierung mit Codex","en":"Concept and 3D visualisation with Codex"},
+    "approach": {"de":"Der Blick wechselt vom Rechner zu den einzelnen Komponenten. So wird die Funktion eines Bauteils direkt dort erklärt, wo es im PC sitzt.","en":"The focus shifts from the computer to its individual components, explaining each part in the context of its position inside the PC."},
     "software": [
       "Blender (Cycles)",
       "Codex"
@@ -991,8 +1000,8 @@
       "en": "Large type and sand-colored accents frame the work against a dark background. As visitors scroll, the letters in the banner drift apart and the showreel comes into focus. A shortcut takes visitors straight to the project selection."
     },
     "process": {
-      "de": "Für das Karussell habe ich zwei Ansichten entwickelt. Am Desktop stehen zwei Arbeiten nebeneinander, auf dem Smartphone lässt sich mit einer Wischbewegung durch einzelne Projekte blättern. Die Website lädt Bilder passend zur Bildschirmgröße und berücksichtigt die Systemeinstellung für reduzierte Bewegung.",
-      "en": "The carousel shows two projects side by side on desktop and a single swipeable project on mobile. Images adapt to the screen size, and the site respects the system preference for reduced motion."
+      "de": "In der Übersicht stehen immer zwei Projekte nebeneinander. Auf dem Smartphone wechselt die Ansicht nach der Kategorienwahl zu einer Liste. Für Bewerbungen kann ich direkt auf ein Fachgebiet verlinken. Wer eine Arbeit öffnet, kann innerhalb derselben Auswahl weiterblättern.",
+      "en": "The overview shows two projects side by side. On mobile, choosing a category switches to a list. I can link directly to a discipline in a job application, and visitors can move between projects within that selection."
     },
     "gallery": [
       {"src":"assets/portfolio-desktop.jpg","alt":{"de":"Startseite des Portfolios am Desktop","en":"Portfolio homepage on desktop"},"caption":{"de":"Desktopansicht","en":"Desktop view"},"fullSize":true},

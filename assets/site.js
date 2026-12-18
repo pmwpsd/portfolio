@@ -1,3 +1,12 @@
+const from = new URLSearchParams(location.search).get('from');
+const scoped = [...document.querySelectorAll('.project-nav')].find(nav=>nav.dataset.scope===from);
+if (scoped) {
+  document.querySelectorAll('.project-nav').forEach(nav=>nav.hidden=nav!==scoped);
+  const back=document.querySelector('.back');
+  back.href=scoped.querySelector('.overview').href;
+  back.textContent='← '+scoped.querySelector('.overview').textContent;
+  document.querySelector('.languages a').search='?from='+from;
+}
 const work = document.querySelector('#work');
 if (work) {
   const grid = work.querySelector('.projects');
@@ -40,6 +49,7 @@ if (work) {
   const buttons = [...work.querySelectorAll('[data-filter]')];
   const steps = work.querySelectorAll('.step');
   const status = work.querySelector('#filter-status');
+  const progress = work.querySelector('.slider-progress');
   const mobile = matchMedia('(max-width:700px)');
   const reel = grid.parentElement;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -48,6 +58,8 @@ if (work) {
   grid.classList.add('carousel');
   const stride = () => items[0].offsetWidth + parseFloat(getComputedStyle(grid).columnGap);
   function update() {
+    progress.hidden = grid.scrollWidth <= grid.clientWidth + 1;
+    if (!progress.hidden) progress.style.setProperty('--progress',Math.min(1,(grid.scrollLeft+grid.clientWidth)/grid.scrollWidth));
     if (mobile.matches && grid.classList.contains('filtered')) {
       if (status.parentElement !== reel) reel.prepend(status);
       const active = buttons.find(b => b.getAttribute('aria-pressed') === 'true');
@@ -63,7 +75,8 @@ if (work) {
     const first = Math.round(grid.scrollLeft / stride()) + 1;
     const last = Math.min(items.length,first + (grid.clientWidth > stride() ? 1 : 0));
     const label = first === last ? first : first + '–' + last;
-    const text = label + ' / ' + items.length;
+    const category = work.querySelector('.filters [aria-pressed=true] span:last-of-type');
+    const text = (category ? category.textContent+' · ' : '') + label + ' / ' + items.length;
     if (status.textContent !== text) status.textContent = text;
     steps.forEach(step => step.hidden = grid.scrollWidth <= grid.clientWidth + 1);
   }
@@ -80,13 +93,17 @@ if (work) {
   grid.addEventListener('scroll',update);
   new ResizeObserver(update).observe(grid);
   mobile.addEventListener('change', update);
-  buttons.forEach(button=>button.onclick=()=>{
+  function select(button,initial=false){
     buttons.forEach(b=>b.setAttribute('aria-pressed',b===button));
     const key = button.dataset.filter;
+    const anchor=button.dataset.anchor||'work';
+    if (!initial) history.replaceState(null,'','#'+anchor);
+    document.querySelector('.languages a').hash=anchor;
     grid.classList.toggle('filtered',key !== 'all');
     cards.forEach(card=>{
       card.getAnimations().forEach(a=>a.cancel());
       card.hidden = key !== 'all' && !card.dataset.categories.split(' ').includes(key);
+      card.querySelector('a').search=key==='all'?'':'?from='+anchor;
     });
     items = cards.filter(card=>!card.hidden);
     items.slice(0,2).forEach(revealImage);
@@ -97,11 +114,32 @@ if (work) {
       {opacity:0,transform:'translateY(32px)',clipPath:'inset(0 0 70% 0)'},
       {opacity:1,transform:'none',clipPath:'inset(0)'}
     ],{duration:540,delay:i*90,easing:'cubic-bezier(.2,.8,.2,1)',fill:'backwards'}));
-    if (mobile.matches)
+    if (initial) {
+      requestAnimationFrame(()=>reel.scrollIntoView({block:mobile.matches?'start':'center',behavior:'instant'}));
+    } else if (mobile.matches)
       reel.scrollIntoView({block:'start',behavior:reduced.matches?'instant':'smooth'});
     else if (grid.getBoundingClientRect().bottom > innerHeight)
       grid.scrollIntoView({block:'nearest',behavior:reduced.matches?'instant':'smooth'});
-  });
+  }
+  buttons.forEach(button=>button.onclick=()=>select(button));
+  function openCategory(){
+    const button=buttons.find(b=>b.dataset.anchor===location.hash.slice(1));
+    if(button) select(button,true);
+    else if(location.hash==='#work' && grid.classList.contains('filtered')){
+      select(buttons[0],true);
+    }
+  }
+  openCategory();
+  window.addEventListener('hashchange',openCategory);
+  const topLink=document.createElement('a');
+  topLink.className='to-top';
+  topLink.href='#main';
+  topLink.textContent='↑';
+  topLink.setAttribute('aria-label',document.documentElement.lang==='de'?'Nach oben':'Back to top');
+  document.body.append(topLink);
+  const showTop=()=>{topLink.hidden=scrollY<innerHeight*1.25};
+  showTop();
+  window.addEventListener('scroll',showTop,{passive:true});
 }
 
 document.querySelectorAll('.external-video').forEach(player => {

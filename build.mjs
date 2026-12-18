@@ -33,6 +33,7 @@ for (const project of allProjects) {
   slugs.add(project.slug);
 }
 const projects = allProjects.filter(project => project.visible).sort((a, b) => a.order - b.order);
+const anchors = { all:'work', graphic:'graphic-design', motion:'motion-design', video:'video-production', digital:'webdesign', app:'app-design', learning:'e-learning', ai:'ki', '3d':'3d' };
 const output = join(root, 'dist');
 await rm(output, { recursive: true, force: true });
 await mkdir(output, { recursive: true });
@@ -134,8 +135,26 @@ for (const lang of languages) {
     let body;
     if (route.project) {
       const p = route.project;
+      const projectNav = ['all',...p.categories].map(key=>{
+        const group=projects.filter(item=>key==='all'||item.categories.includes(key));
+        const index=group.indexOf(p);
+        const nextLink=dir=>{
+          const item=group[(index+dir+group.length)%group.length];
+          const label=dir<0 ? (lang==='de'?'← Vorheriges Projekt':'← Previous project') : (lang==='de'?'Nächstes Projekt →':'Next project →');
+          const path=urlFor(lang,'projekte/'+item.slug+'/');
+          const thumb=item.cover||item.screenshot;
+          return '<a class="neighbor" href="'+href(path)+(key==='all'?'':'?from='+anchors[key])+'">'+
+            (thumb?'<img loading="lazy" src="'+href(thumb)+'" alt="">':'')+
+            '<span><small>'+label+'</small>'+titleOf(item)+'</span></a>';
+        };
+        return `<nav class="project-nav" data-scope="${anchors[key]}" ${key==='all'?'':'hidden'} aria-label="${t.work}">
+          ${group.length>2?nextLink(-1):''}
+          <a class="overview" href="${home}#${anchors[key]}">${key==='all'?t.all:t.categories[key]}</a>
+          ${group.length>1?nextLink(1):''}
+        </nav>`;
+      }).join('');
       const coverInGallery = p.gallery?.some(item => item.src === p.cover);
-      const showCover = p.cover && p.cover !== p.video?.poster && !coverInGallery;
+      const showCover = p.cover && !p.video && !coverInGallery;
       const showPhone = !p.cover && p.categories.includes('app') && !p.gallery?.some(item => item.src === p.screenshot);
       const designFigures = (items, prefix, headingLevel) => `<div class="model-grid">${items.map((item, index) => {
         const id = prefix + '-' + index;
@@ -174,6 +193,7 @@ for (const lang of languages) {
           return '<figure>' + media + (item.caption ? '<figcaption>' + tr(item.caption) + '</figcaption>' : '') + '</figure>';
         }).join('') + '</div>' : ''}
         ${p.sourceLink ? '<a class="button secondary" href="' + esc(p.sourceLink.url) + '">' + tr(p.sourceLink.label) + ' ' + arrow + '</a>' : ''}
+        ${projectNav}
       </article>`;
     } else if (route.legal) {
       const isPrivacy = route.legal === 'privacy';
@@ -198,7 +218,7 @@ for (const lang of languages) {
           <div class="hero-bottom">
             <div class="actions"><a class="hero-action hero-action-primary" href="#work"><span aria-hidden="true">↓</span>${t.workAction}</a><a class="hero-action" href="#contact">${t.contactAction} ${arrow}</a>${profile.showreel ? '<a class="hero-action" href="#showreel">' + t.showreel + ' ↓</a>' : ''}</div>
             <div class="hero-copy"><p class="hero-line">${t.heroFocus}</p>
-            <p class="intro">${t.intro}</p></div>
+            <p class="intro">${t.intro}</p><p class="availability">${lang==='de'?'Offen für neue berufliche Herausforderungen':'Open to new opportunities'}</p></div>
           </div>
         </div>
       </section>
@@ -210,7 +230,7 @@ for (const lang of languages) {
         ${categories.slice(1).map(([key,label]) => {
           const items = projects.filter(p=>p.categories.includes(key));
           const sample = items.find(p=>p.slug===({graphic:'photoshop-bildkompositionen',video:'leben',digital:'peru-dschungel-tour','3d':'gaming-pc',ai:'rift',app:'lumivelo'})[key]) || items.find(p=>p.cover);
-          return '<button data-filter="'+key+'" aria-pressed="false">'+(sample ? '<span class="tile-art">'+deferred(image(sample.cover,'','(max-width:700px) 45vw, min(31vw,435px)'))+'</span>' : '')+'<span>'+label+'</span><small aria-hidden="true">'+String(items.length).padStart(2,'0')+'</small></button>';
+          return '<button data-filter="'+key+'" data-anchor="'+anchors[key]+'" aria-pressed="false">'+(sample ? '<span class="tile-art">'+deferred(image(sample.cover,'','(max-width:700px) 45vw, min(31vw,435px)'))+'</span>' : '')+'<span>'+label+'</span><small aria-hidden="true">'+String(items.length).padStart(2,'0')+'</small></button>';
         }).join('')}
       </div>
       <div class="reel" role="region" aria-label="${t.work}">
@@ -218,7 +238,7 @@ for (const lang of languages) {
         <div class="projects" id="project-grid">${projects.map(p => card(p)).join('')}</div>
         <button hidden class="step next" aria-label="${lang==='de'?'Nächstes Projekt':'Next project'}" aria-controls="project-grid"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
       </div>
-      <p role="status" id="filter-status"></p>
+      <p role="status" id="filter-status"></p><div class="slider-progress" hidden aria-hidden="true"></div>
         <p class="work-note">${t.performanceNote} <a href="#contact">${t.performanceAction} ${arrow}</a></p>
       </section>
       <section class="frame section about" id="about"><div><p class="kicker">${t.about}</p><h2>${t.aboutTitle}</h2><p>${t.bio}</p><p>${t.philosophy}</p></div>
@@ -235,6 +255,8 @@ for (const lang of languages) {
     const html = `<!doctype html>
 <html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101110"><title>${documentTitle}</title>
 <meta name="description" content="${description}"><meta property="og:title" content="${documentTitle}"><meta property="og:description" content="${description}">
+<meta property="og:image" content="${esc(base || 'https://pmwpsd.github.io/portfolio/')}assets/pascal-wagner.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 ${canonical}${alternates}<link rel="icon" type="image/svg+xml" href="${a}pw.svg">
 <link rel="stylesheet" href="${a}style.css?v=${stylesVersion}"><script defer src="${a}site.js?v=${scriptVersion}"></script>${route.path === "" ? motionScripts.map(file=>'<script defer src="'+a+file+'"></script>').join("") : ""}</head>
 <body><a class="skip" href="#main">${t.skip}</a>${nav}<main id="main">${body}</main>${footer}</body></html>`;
