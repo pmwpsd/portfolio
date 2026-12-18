@@ -185,11 +185,10 @@ h2{font-size:clamp(38px,4.7vw,68px);font-weight:600;margin-bottom:22px}
   .reset-work{font-size:12px;padding:8px 10px}
   .filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:36px}
   .filters button{min-height:88px;font-size:clamp(15px,4vw,20px)}
-  .carousel .project{flex-basis:100%}
-  .reel{margin:0}
-  .step{top:100%;margin-top:8px;transform:none}
-  .prev{left:0}.next{right:0}
-  #filter-status{margin:8px 0 16px;line-height:44px}
+  .work .projects.carousel{display:grid;grid-auto-rows:auto;gap:32px;overflow:visible;scroll-snap-type:none}
+  .carousel .project>a{transform:none!important}
+  .reel{margin:0;scroll-margin-top:24px}
+  #filter-status{margin:0 0 18px;text-align:left}
   .frame{width:calc(100% - 36px)}
   .site-header{height:65px;grid-template-columns:auto 1fr auto;gap:14px}
   .site-header nav{justify-content:center;gap:clamp(8px,3vw,18px);font-size:12px}

@@ -40,12 +40,27 @@ if (work) {
   const buttons = [...work.querySelectorAll('[data-filter]')];
   const steps = work.querySelectorAll('.step');
   const status = work.querySelector('#filter-status');
+  const mobile = matchMedia('(max-width:700px)');
+  const reel = grid.parentElement;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   let items = cards;
   work.querySelector('.filters').hidden = buttons[0].hidden = false;
   grid.classList.add('carousel');
   const stride = () => items[0].offsetWidth + parseFloat(getComputedStyle(grid).columnGap);
   function update() {
+    if (mobile.matches) {
+      if (status.parentElement !== reel) reel.prepend(status);
+      const active = buttons.find(b => b.getAttribute('aria-pressed') === 'true');
+      const category = active.querySelector('span:last-of-type')?.textContent || active.textContent;
+      const noun = document.documentElement.lang === 'de' ? 'Projekt' : 'Project';
+      const plural = document.documentElement.lang === 'de' ? 'e' : 's';
+      const label = active.dataset.filter === 'all' ? category + ' (' + items.length + ')' :
+        category + ' · ' + items.length + ' ' + noun + (items.length === 1 ? '' : plural);
+      if (status.textContent !== label) status.textContent = label;
+      steps.forEach(step => step.hidden = true);
+      return;
+    }
+    if (status.parentElement === reel) reel.after(status);
     const first = Math.round(grid.scrollLeft / stride()) + 1;
     const last = Math.min(items.length,first + (grid.clientWidth > stride() ? 1 : 0));
     const label = first === last ? first : first + '–' + last;
@@ -65,6 +80,7 @@ if (work) {
   steps.forEach((step,i)=>step.onclick=()=>move(i?1:-1));
   grid.addEventListener('scroll',update);
   new ResizeObserver(update).observe(grid);
+  mobile.addEventListener('change', update);
   buttons.forEach(button=>button.onclick=()=>{
     buttons.forEach(b=>b.setAttribute('aria-pressed',b===button));
     const key = button.dataset.filter;
@@ -81,7 +97,9 @@ if (work) {
       {opacity:0,transform:'translateY(32px)',clipPath:'inset(0 0 70% 0)'},
       {opacity:1,transform:'none',clipPath:'inset(0)'}
     ],{duration:540,delay:i*90,easing:'cubic-bezier(.2,.8,.2,1)',fill:'backwards'}));
-    if (grid.getBoundingClientRect().bottom > innerHeight)
+    if (mobile.matches)
+      reel.scrollIntoView({block:'start',behavior:reduced.matches?'instant':'smooth'});
+    else if (grid.getBoundingClientRect().bottom > innerHeight)
       grid.scrollIntoView({block:'nearest',behavior:reduced.matches?'instant':'smooth'});
   });
 }
