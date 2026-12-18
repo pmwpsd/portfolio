@@ -37,7 +37,7 @@
     gsap.fromTo(reel,{scale:wide?.56:.78,rotation:wide?-5:-2,clipPath:'inset(0 10% round 36px)'},
       {scale:1,rotation:0,clipPath:'inset(0 0% round 0px)',ease:'power2.out',
         scrollTrigger:scrub('#showreel','top 96%','top 22%')});
-    for(const h of all('.section h2')){
+    for(const h of all('.section:not(.about) h2')){
       gsap.from(h,{xPercent:-5,rotation:-3,clipPath:'inset(0 100% 0 0)',duration:.85,ease:'power3.out',
         scrollTrigger:scrub(h,'top 98%','clamp(top 72%)')});
     }
@@ -63,18 +63,18 @@
     listen($('#work'),'click',()=>requestAnimationFrame(depth));
     const portrait=$('.about-portrait');
     const photo=portrait.querySelector('img');
-    gsap.set(portrait,{clipPath:'inset(100% 0 0 0)'});
-    const reveal=gsap.timeline({paused:true})
-      .fromTo(portrait,{clipPath:'polygon(0% 100%,100% 100%,100% 100%,0% 100%)'},
-        {clipPath:'polygon(0% 34%,100% 8%,100% 100%,0% 100%)',duration:.65,ease:'power2.inOut'})
-      .to(portrait,{clipPath:'polygon(0% 0%,100% 0%,100% 100%,0% 100%)',duration:.52,ease:'power2.out'})
-      .fromTo(photo,{scale:1.35,yPercent:6},{scale:1,yPercent:0,duration:1.45,ease:'power2.out'},0);
-    // Keep the mask closed until decoding finishes, then follow scroll in either direction.
+    const copy=$('.about > div');
+    gsap.fromTo(copy,{opacity:0},{opacity:1,ease:'sine.out',
+      scrollTrigger:{...scrub(copy,'top 98%','clamp(top 76%)'),scrub:.25}});
+    const reveal=gsap.timeline({paused:true,defaults:{duration:1}})
+      .fromTo(photo,{opacity:0,scale:1.045,y:14},
+        {opacity:1,scale:1,y:0,ease:'sine.out'});
+    // Blend in late-loading photos while keeping scroll reversible.
     const state={progress:0,ready:0};
     const syncPortrait=()=>reveal.progress(state.progress*state.ready);
     gsap.to(state,{progress:1,ease:'none',onUpdate:syncPortrait,
-      scrollTrigger:{...scrub(portrait,'top 97%','top 44%'),scrub:.65}});
-    const decoded=gsap.to(state,{ready:1,paused:true,duration:1.45,ease:'none',onUpdate:syncPortrait});
+      scrollTrigger:{...scrub(portrait,'top 99%','clamp(top 58%)'),scrub:.35}});
+    const decoded=gsap.to(state,{ready:1,paused:true,duration:.65,ease:'sine.inOut',onUpdate:syncPortrait});
     const preload=new IntersectionObserver(([entry])=>{
       if(!entry.isIntersecting) return;
       preload.disconnect();
@@ -85,13 +85,6 @@
       });
     },{rootMargin:'900px 0px'});
     preload.observe(portrait);
-    const bio=$('.about p:not(.kicker)');
-    const text=bio.textContent;
-    bio.replaceChildren(...text.split(/(\s+)/).map(word=>{
-      if(!word.trim()) return document.createTextNode(word);
-      const span=document.createElement('span');span.textContent=word;return span;
-    }));
-    gsap.from(bio.children,{opacity:.43,stagger:.045,duration:.22,ease:'none',scrollTrigger:scrub(bio,'top 88%','bottom 65%')});
     for(const row of all('.timeline li,.skills>div')){
       gsap.fromTo(row,{'--stroke':0,y:30,opacity:.2},{'--stroke':1,y:0,opacity:1,duration:.85,
         ease:'power2.out',scrollTrigger:scrub(row,'top 99%','clamp(top 78%)')});
@@ -100,7 +93,7 @@
     return ()=>{
       abort.abort();preload.disconnect();meter.remove();cancelAnimationFrame(frame);
       all('.project>a').forEach(el=>el.style.removeProperty('transform'));
-      title.innerHTML=original;title.removeAttribute('aria-label');bio.textContent=text;
+      title.innerHTML=original;title.removeAttribute('aria-label');
     };
   });
 })();
