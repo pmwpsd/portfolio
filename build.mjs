@@ -235,7 +235,8 @@ for (const lang of languages) {
     const html = `<!doctype html>
 <html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101110"><title>${documentTitle}</title>
 <meta name="description" content="${description}"><meta property="og:title" content="${documentTitle}"><meta property="og:description" content="${description}">
-${canonical}${alternates}<link rel="stylesheet" href="${a}style.css?v=${stylesVersion}"><script defer src="${a}site.js?v=${scriptVersion}"></script>${route.path === "" ? motionScripts.map(file=>'<script defer src="'+a+file+'"></script>').join("") : ""}</head>
+${canonical}${alternates}<link rel="icon" type="image/svg+xml" href="${a}pw.svg">
+<link rel="stylesheet" href="${a}style.css?v=${stylesVersion}"><script defer src="${a}site.js?v=${scriptVersion}"></script>${route.path === "" ? motionScripts.map(file=>'<script defer src="'+a+file+'"></script>').join("") : ""}</head>
 <body><a class="skip" href="#main">${t.skip}</a>${nav}<main id="main">${body}</main>${footer}</body></html>`;
     await mkdir(join(output, current), { recursive: true });
     await writeFile(join(output, current, 'index.html'), html);

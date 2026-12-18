@@ -5,8 +5,8 @@
     "categories": ["ai", "3d"],
     "order": 12.5,
     "visible": true,
-    "cover": "assets/noel-cover.webp",
-    "coverAlt": { "de": "Goldener NOEL-Schriftzug auf schwarzem Glas", "en": "Gold NOEL lettering on black glass" },
+    "cover": "assets/noel-spot-card.webp",
+    "coverAlt": { "de": "Schwarzer NOEL-Flakon mit goldenem Verschluss", "en": "Black NOEL perfume bottle with a gold cap" },
     "description": {
       "de": "Für den Konzeptspot zu NOEL Eau de Parfum habe ich mit Codex und Blender einen schwarzen Flakon in goldenem Licht inszeniert. Das Making-of zeigt, wie aus dem untexturierten 3D-Modell durch Animation, Materialien, Licht und Wasserreflexionen die fertige Szene entstand.",
       "en": "I used Codex and Blender to light a black perfume bottle in gold for this NOEL Eau de Parfum concept ad. The making-of follows the process from an untextured 3D model to the final animation, with materials, lighting and reflections on water."
@@ -921,10 +921,10 @@
     ],
     "order": 13,
     "visible": true,
-    "cover": "assets/rift-splash.webp",
+    "cover": "assets/rift-end-card.webp",
     "coverAlt": {
-      "de": "Wasser spritzt aus der geöffneten RIFT-Dose",
-      "en": "Water splashing out of the open RIFT can"
+      "de": "Orangefarbene RIFT-Dose der Sorte Blood Orange",
+      "en": "Orange can of RIFT Blood Orange"
     },
     "description": {
       "de": "Für die fiktive Getränkemarke RIFT entstand eine 3D-Szene im Hochformat. Anhand meiner Prompts übernahm GPT Astra 6.3 die gesamte Modellierung und Animation in Blender. Auch das Rendering erfolgte in Blender.",
@@ -938,7 +938,7 @@
       "type": "local",
       "format": "portrait",
       "src": "assets/rift.mp4",
-      "poster": "assets/rift-splash.webp"
+      "poster": "assets/rift-end.webp"
     }
   },
   {
