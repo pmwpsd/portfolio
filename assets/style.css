@@ -195,7 +195,7 @@ h2{font-size:clamp(38px,4.7vw,68px);font-weight:600;margin-bottom:22px}
   .reel .step{top:100%;margin-top:12px;transform:none}
   .reel .prev{left:0}
   .reel .next{right:0}
-  .reel + #filter-status{margin:12px 0 16px;line-height:44px}
+  .reel + #filter-status{margin:12px 52px 16px;line-height:44px;text-align:center}
   .carousel .project>a{transform:none!important}
   .reel{margin:0;scroll-margin-top:24px}
   #filter-status{margin:0 0 18px;text-align:left}
