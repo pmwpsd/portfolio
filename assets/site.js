@@ -48,14 +48,13 @@ if (work) {
   grid.classList.add('carousel');
   const stride = () => items[0].offsetWidth + parseFloat(getComputedStyle(grid).columnGap);
   function update() {
-    if (mobile.matches) {
+    if (mobile.matches && grid.classList.contains('filtered')) {
       if (status.parentElement !== reel) reel.prepend(status);
       const active = buttons.find(b => b.getAttribute('aria-pressed') === 'true');
       const category = active.querySelector('span:last-of-type')?.textContent || active.textContent;
       const noun = document.documentElement.lang === 'de' ? 'Projekt' : 'Project';
       const plural = document.documentElement.lang === 'de' ? 'e' : 's';
-      const label = active.dataset.filter === 'all' ? category + ' (' + items.length + ')' :
-        category + ' · ' + items.length + ' ' + noun + (items.length === 1 ? '' : plural);
+      const label = category + ' · ' + items.length + ' ' + noun + (items.length === 1 ? '' : plural);
       if (status.textContent !== label) status.textContent = label;
       steps.forEach(step => step.hidden = true);
       return;
@@ -84,6 +83,7 @@ if (work) {
   buttons.forEach(button=>button.onclick=()=>{
     buttons.forEach(b=>b.setAttribute('aria-pressed',b===button));
     const key = button.dataset.filter;
+    grid.classList.toggle('filtered',key !== 'all');
     cards.forEach(card=>{
       card.getAnimations().forEach(a=>a.cancel());
       card.hidden = key !== 'all' && !card.dataset.categories.split(' ').includes(key);

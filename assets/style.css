@@ -185,7 +185,17 @@ h2{font-size:clamp(38px,4.7vw,68px);font-weight:600;margin-bottom:22px}
   .reset-work{font-size:12px;padding:8px 10px}
   .filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:36px}
   .filters button{min-height:88px;font-size:clamp(15px,4vw,20px)}
-  .work .projects.carousel{display:grid;grid-auto-rows:auto;gap:32px;overflow:visible;scroll-snap-type:none}
+  .work .projects.carousel.filtered{display:grid;grid-auto-rows:auto;gap:32px;overflow:visible;scroll-snap-type:none}
+  .work .carousel:not(.filtered){gap:12px}
+  .carousel:not(.filtered) .project{flex-basis:calc(50% - 6px)}
+  .carousel:not(.filtered) .project-info{align-items:flex-start;padding:12px 0}
+  .carousel:not(.filtered) .project-arrow{display:none}
+  .carousel:not(.filtered) .project-tags{font-size:10px;letter-spacing:0}
+  .carousel:not(.filtered) h3{font-size:clamp(16px,4.4vw,22px);hyphens:auto}
+  .reel .step{top:100%;margin-top:12px;transform:none}
+  .reel .prev{left:0}
+  .reel .next{right:0}
+  .reel + #filter-status{margin:12px 0 16px;line-height:44px}
   .carousel .project>a{transform:none!important}
   .reel{margin:0;scroll-margin-top:24px}
   #filter-status{margin:0 0 18px;text-align:left}

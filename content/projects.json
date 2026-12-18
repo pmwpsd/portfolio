@@ -3,7 +3,7 @@
     "slug": "noel",
     "title": { "de": "NOEL | 3D-Werbespot", "en": "NOEL | 3D Concept Ad" },
     "categories": ["ai", "3d"],
-    "order": 12.5,
+    "order": 9,
     "visible": true,
     "cover": "assets/noel-spot-card.webp",
     "coverAlt": { "de": "Schwarzer NOEL-Flakon mit goldenem Verschluss", "en": "Black NOEL perfume bottle with a gold cap" },
