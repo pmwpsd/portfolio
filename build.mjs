@@ -241,7 +241,7 @@ for (const lang of languages) {
       <p role="status" id="filter-status"></p><div class="slider-progress" hidden aria-hidden="true"></div>
         <p class="work-note">${t.performanceNote} <a href="#contact">${t.performanceAction} ${arrow}</a></p>
       </section>
-      <section class="frame section about" id="about"><div><p class="kicker">${t.about}</p><h2>${t.aboutTitle}</h2><p>${t.bio}</p><p>${t.philosophy}</p></div>
+      <section class="frame section about" id="about"><div><p class="kicker">${t.about}</p><h2>${t.aboutTitle}</h2>${t.bio.map(text => '<p>' + text + '</p>').join('')}<p><strong>${t.philosophy}</strong></p></div>
         ${profile.portrait ? '<figure class="about-portrait">' + image(profile.portrait, (lang === 'de' ? 'Porträt von ' : 'Portrait of ') + profile.name) + '</figure>' : ''}
         <ol class="timeline">${t.timeline.map(([date, item]) => '<li><span>' + date + '</span>' + item + '</li>').join('')}</ol>
       </section>

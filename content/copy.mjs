@@ -12,8 +12,13 @@ const de = {
   placeholder: 'Platzhalter', view: 'Projekt ansehen',
   appScreen: 'Screenshot folgt', preview: 'Interaktive Vorschau öffnen',
   about: 'Über mich', aboutTitle: 'Gestaltung, die erklärt.',
-  bio: 'Kreativer Allrounder mit Erfahrung im Mediendesign. Ich komme aus dem Großraum Stuttgart. Meine Schwerpunkte sind Grafikdesign, Bildbearbeitung und Retusche sowie Motion Design, Animation und Postproduktion. Beim Georg Thieme Verlag habe ich rund acht Jahre Berufserfahrung gesammelt und komplexe medizinische Themen visuell aufbereitet. In meinen Arbeiten gestalte ich redaktionelle Layouts und setze aus einzelnen Bildern stimmige Kompositionen zusammen. KI setze ich regelmäßig ein, um visuelle Ideen zu erkunden und digitale Anwendungen zu entwickeln.',
-  philosophy: 'Mich interessiert, wie Gestaltung Orientierung schafft. Das reicht vom Timing einer Animation über ein wiederverwendbares Grafik-Template bis zur Struktur einer App.',
+  bio: [
+    "Hi, ich bin Pascal – kreativer Allrounder aus dem Großraum Stuttgart mit einer Leidenschaft für Design, Technologie und alles, was sich dazwischen bewegt.",
+    "Mich begeistert es, aus einer ersten Idee etwas entstehen zu lassen. Dabei kann ich mich genauso in den Details einer aufwendigen Photoshop-Komposition verlieren wie in der Entwicklung einer Animation oder einer eigenen App.",
+    "Ich probiere gerne Neues aus, hinterfrage bestehende Lösungen und bringe mir regelmäßig neue Techniken bei. Besonders die Möglichkeiten künstlicher Intelligenz haben meinen kreativen Spielraum in den letzten Jahren enorm erweitert.",
+    "Mein berufsbegleitendes Mediendesignstudium und meine langjährige Tätigkeit beim Georg Thieme Verlag haben mich dabei sowohl fachlich als auch persönlich geprägt."
+  ],
+  philosophy: "Was mich antreibt? Die Neugier darauf, was sich aus einer Idee noch alles machen lässt.",
   timeline: [['2021', 'Ausbildung zum Mediengestalter abgeschlossen'], ['Berufsbegleitend', 'Bachelorstudium in Mediendesign abgeschlossen'], ['Rund acht Jahre', 'Berufserfahrung beim Georg Thieme Verlag']],
   skills: 'Kompetenzen & Tools', skillGroups: [
     ['Bewegtbild', 'Motion Design · Motion Graphics · 2D-Animation · Videoschnitt · Postproduktion · Erklärvideos · Multimedia-Produktion'],
@@ -53,8 +58,13 @@ const en = {
   placeholder: 'Placeholder', view: 'View project',
   appScreen: 'Screenshot coming soon', preview: 'Open interactive preview',
   about: 'About me', aboutTitle: 'Design that makes things clear.',
-  bio: 'I am a versatile creative with a background in media design, based near Stuttgart. My areas of expertise include graphic design, image editing and retouching, as well as motion design, animation and post-production. Over roughly eight years at Georg Thieme Verlag, I turned complex medical topics into visual content. My portfolio includes editorial layouts and photo composites that bring individual images together into a cohesive scene. I regularly use AI to explore visual ideas and develop digital applications.',
-  philosophy: 'I’m interested in how design helps people find their way through information, from the timing of an animation to reusable graphic templates and the structure of an app.',
+  bio: [
+    "Hi, I’m Pascal, a creative all-rounder based near Stuttgart with a passion for design, technology and everything in between.",
+    "I love watching an idea take shape. I can get just as absorbed in the details of a complex Photoshop composite as I can in creating an animation or building an app of my own.",
+    "I enjoy trying new things, questioning familiar solutions and teaching myself new techniques. Over the past few years, AI has opened up a whole new range of creative possibilities for me.",
+    "Studying media design while working and spending much of my career at Georg Thieme Verlag have shaped me both personally and professionally."
+  ],
+  philosophy: "What drives me? Curiosity about how far I can take an idea.",
   timeline: [['2021', 'Completed vocational training in media design'], ['Part-time studies', 'Completed a bachelor’s degree in media design while working'], ['Around eight years', 'Professional experience at Georg Thieme Verlag']],
   skills: 'Skills & Tools', skillGroups: [
     ['Motion and video', 'Motion design · Motion graphics · 2D animation · Video editing · Post-production · Explainer videos · Multimedia production'],
