@@ -308,7 +308,11 @@
       }
     ],
     "video": null,
-    "preview": "",
+    "preview": "https://play.google.com/store/apps/details?id=app.whoelse",
+    "previewLabel": {
+      "de": "App bei Google Play ansehen",
+      "en": "View app on Google Play"
+    },
     "cover": "assets/who-else-cover.webp",
     "coverAlt": {
       "de": "Who Else? Vorschaubanner mit einer Beispielfrage und zwei Antwortbuttons.",

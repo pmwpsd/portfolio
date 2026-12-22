@@ -187,7 +187,7 @@ h2{font-size:clamp(38px,4.7vw,68px);font-weight:600;margin-bottom:22px}
   .filters button{min-height:88px;font-size:clamp(15px,4vw,20px)}
   .work .projects.carousel.filtered{display:grid;grid-auto-rows:auto;gap:32px;overflow:visible;scroll-snap-type:none}
   .work .carousel:not(.filtered){gap:12px}
-  .carousel:not(.filtered) .project{flex-basis:calc(50% - 6px)}
+  .carousel:not(.filtered) .project{flex-basis:100%}
   .carousel:not(.filtered) .project-info{align-items:flex-start;padding:12px 0}
   .carousel:not(.filtered) .project-arrow{display:none}
   .carousel:not(.filtered) .project-tags{font-size:10px;letter-spacing:0}
