@@ -58,8 +58,8 @@
       "en": "A woman washing a black car with a sponge."
     },
     "description": {
-      "de": "Für APEX habe ich aus Stockvideos einen Hochkant-Werbespot zum Thema Fahrzeugpflege entwickelt. Im Vorher-Nachher-Vergleich laufen das Rohmaterial und die fertigen Szenen direkt nebeneinander.",
-      "en": "I developed a vertical spec ad for APEX using stock footage of car detailing. The before-and-after video shows the original footage alongside the finished scenes."
+      "de": "APEX ist ein fiktives Werbekonzept für Fahrzeugpflege. Für den Hochkantspot habe ich Stockvideos verwendet. Im Vorher-Nachher-Vergleich laufen das Rohmaterial und die fertigen Szenen direkt nebeneinander.",
+      "en": "APEX is a fictional advertising concept for car detailing. I used stock footage for the vertical ad. The before-and-after video shows the original footage alongside the finished scenes."
     },
     "role": { "de": "Kreative Leitung und Feedback per Chat", "en": "Creative direction and feedback via chat" },
     "approach": {
@@ -83,13 +83,13 @@
       "en": "A man in an orange cap presents a kitchen knife at a cutting board."
     },
     "description": {
-      "de": "Für dieses Werbekonzept habe ich Aufnahmen aus einer Küchenmesser-Demonstration zu einem kurzen Hochkantvideo für XINZUO zusammengestellt.",
-      "en": "For this XINZUO performance ad concept, I turned footage from a kitchen knife demonstration into a short vertical video."
+      "de": "Für XINZUO habe ich einen kurzen Werbespot im Hochkantformat konzipiert. Er zeigt ein Küchenmesser im Einsatz.",
+      "en": "I developed the concept for a short vertical ad showing a XINZUO kitchen knife in action."
     },
-    "role": { "de": "Konzeption und KI-gestützter Videoschnitt", "en": "Concept and AI-assisted video editing" },
+    "role": { "de": "Konzeption und kreative Leitung per Chat", "en": "Concept and creative direction via chat" },
     "approach": {
-      "de": "Für den Schnitt in Premiere Pro habe ich mit Codex (GPT Astra 6.3) gearbeitet. Das Ausgangsmaterial stammt aus dem Wettbewerb „Fun Kitchen Knife Video Edits“ auf Freelancer.",
-      "en": "I worked with Codex (GPT Astra 6.3) to edit the video in Premiere Pro. The original footage came from the “Fun Kitchen Knife Video Edits” contest on Freelancer."
+      "de": "Die KI übernahm die gesamte Videobearbeitung in Premiere Pro. Ich steuerte Codex (GPT Astra 6.3) ausschließlich per Chat und gab dort sämtliche Anweisungen und Korrekturen ein. Das Ausgangsmaterial stammt aus dem Wettbewerb „Fun Kitchen Knife Video Edits“ auf Freelancer.",
+      "en": "AI handled all video editing in Premiere Pro. I directed Codex (GPT Astra 6.3) entirely through chat, including every instruction and correction. The original footage came from the “Fun Kitchen Knife Video Edits” contest on Freelancer."
     },
     "software": ["Codex (GPT Astra 6.3)", "Premiere Pro"],
     "video": { "type": "youtube", "id": "6EvdXssEhZ8", "format": "portrait", "poster": "assets/xinzuo.jpg" },
