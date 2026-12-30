@@ -72,6 +72,31 @@
     "makingOfLabel": { "de": "Vorher / Nachher", "en": "Before / After" }
   },
   {
+    "slug": "xinzuo",
+    "title": { "de": "XINZUO | Performance-Ad-Konzept", "en": "XINZUO | Performance Ad Concept" },
+    "categories": ["video", "ai"],
+    "order": 10.75,
+    "visible": true,
+    "cover": "assets/xinzuo.jpg",
+    "coverAlt": {
+      "de": "Ein Mann mit orangefarbener Kappe präsentiert ein Küchenmesser am Schneidebrett.",
+      "en": "A man in an orange cap presents a kitchen knife at a cutting board."
+    },
+    "description": {
+      "de": "Für dieses Werbekonzept habe ich Aufnahmen aus einer Küchenmesser-Demonstration zu einem kurzen Hochkantvideo für XINZUO zusammengestellt.",
+      "en": "For this XINZUO performance ad concept, I turned footage from a kitchen knife demonstration into a short vertical video."
+    },
+    "role": { "de": "Konzeption und KI-gestützter Videoschnitt", "en": "Concept and AI-assisted video editing" },
+    "approach": {
+      "de": "Für den Schnitt in Premiere Pro habe ich mit Codex (GPT Astra 6.3) gearbeitet. Das Ausgangsmaterial stammt aus dem Wettbewerb „Fun Kitchen Knife Video Edits“ auf Freelancer.",
+      "en": "I worked with Codex (GPT Astra 6.3) to edit the video in Premiere Pro. The original footage came from the “Fun Kitchen Knife Video Edits” contest on Freelancer."
+    },
+    "software": ["Codex (GPT Astra 6.3)", "Premiere Pro"],
+    "video": { "type": "youtube", "id": "6EvdXssEhZ8", "format": "portrait", "poster": "assets/xinzuo.jpg" },
+    "preview": "https://www.freelancer.in/contest/Fun-Kitchen-Knife-Video-Edits-2660501",
+    "previewLabel": { "de": "Footage-Quelle auf Freelancer", "en": "Footage source on Freelancer" }
+  },
+  {
     "slug": "photoshop-bildkompositionen",
     "title": {
       "de": "Photoshop-Bildkompositionen",
