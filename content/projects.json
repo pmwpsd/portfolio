@@ -528,6 +528,7 @@
     "video": {
       "type": "youtube",
       "id": "Fn8aeJ9JvSo",
+      "format": "portrait",
       "poster": "assets/ai-evolution.webp"
     },
     "role": {"de":"Videoschnitt und Postproduktion","en":"Video editing and post-production"},
