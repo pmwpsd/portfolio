@@ -47,6 +47,31 @@
     ]
   },
   {
+    "slug": "apex",
+    "title": { "de": "APEX | KI-Werbespot", "en": "APEX | AI-Edited Spec Ad" },
+    "categories": ["video", "ai"],
+    "order": 10.5,
+    "visible": true,
+    "cover": "assets/apex-spot.jpg",
+    "coverAlt": {
+      "de": "Eine Frau wäscht ein schwarzes Auto mit einem Schwamm.",
+      "en": "A woman washing a black car with a sponge."
+    },
+    "description": {
+      "de": "Für APEX habe ich aus Stockvideos einen Hochkant-Werbespot zum Thema Fahrzeugpflege entwickelt. Im Vorher-Nachher-Vergleich laufen das Rohmaterial und die fertigen Szenen direkt nebeneinander.",
+      "en": "I developed a vertical spec ad for APEX using stock footage of car detailing. The before-and-after video shows the original footage alongside the finished scenes."
+    },
+    "role": { "de": "Kreative Leitung und Feedback per Chat", "en": "Creative direction and feedback via chat" },
+    "approach": {
+      "de": "Die gesamte Videobearbeitung in After Effects übernahm Codex (GPT Astra 6.3). Ich gab alle Anweisungen per Chat, prüfte die Ergebnisse und formulierte auch jede Korrektur ausschließlich als Chatnachricht.",
+      "en": "Codex (GPT Astra 6.3) handled all video editing in After Effects. I reviewed the results and directed every step, from the initial instructions to the final corrections, entirely through chat."
+    },
+    "software": ["Codex (GPT Astra 6.3)", "After Effects"],
+    "video": { "type": "youtube", "id": "OsOf5rQk9jY", "format": "portrait", "poster": "assets/apex-spot.jpg" },
+    "makingOf": { "type": "youtube", "id": "GxSrYiFE_BQ", "format": "portrait", "poster": "assets/apex-comparison.jpg" },
+    "makingOfLabel": { "de": "Vorher / Nachher", "en": "Before / After" }
+  },
+  {
     "slug": "photoshop-bildkompositionen",
     "title": {
       "de": "Photoshop-Bildkompositionen",

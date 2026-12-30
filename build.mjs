@@ -179,7 +179,7 @@ for (const lang of languages) {
         ${['brief','approach','process','outcome'].map(key => local(p[key], lang) ? '<section><h2>' + t.fields[key] + '</h2><p>' + tr(p[key]) + '</p></section>' : '').join('')}
         ${p.makingOf ? `<div class="video-pair">
           <section><h2>${lang === 'de' ? 'Werbespot' : 'Commercial'}</h2>${video(p.video)}</section>
-          <section><h2>${lang === 'de' ? 'Making-of' : 'Making of'}</h2>${video(p.makingOf)}</section>
+          <section><h2>${p.makingOfLabel ? tr(p.makingOfLabel) : lang === 'de' ? 'Making-of' : 'Making of'}</h2>${video(p.makingOf)}</section>
         </div>` : video(p.video)}
         ${p.models?.length || p.personas?.length ? `<section class="project-models">
           <h2>${t.fields.process}</h2>

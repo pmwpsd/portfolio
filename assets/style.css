@@ -162,6 +162,7 @@ h2{font-size:clamp(38px,4.7vw,68px);font-weight:600;margin-bottom:22px}
 .video-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:32px;max-width:792px;margin:40px auto}
 .video-pair section{width:100%;max-width:380px;margin:0 auto;white-space:normal}
 .video-pair .video-play{aspect-ratio:9/16}
+.video-pair .video-play img[src*="/apex-"]{object-fit:cover}
 #showreel .external-video{width:min(100%,880px);margin-inline:auto}
 #showreel .video-play-icon{place-self:center;width:min(15%,68px);background:rgb(16 16 16 / 50%)}
 .video-play{position:relative;display:grid;place-items:center;width:100%;aspect-ratio:16/9;padding:0;border:0;background:#101010}
