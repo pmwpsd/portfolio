@@ -47,6 +47,24 @@
     ]
   },
   {
+    "slug": "papergo-video",
+    "title": { "de": "PaperGo | SaaS-Konzeptvideo", "en": "PaperGo | SaaS Concept Video" },
+    "categories": ["motion", "ai"],
+    "order": 10.25,
+    "visible": true,
+    "cover": "assets/papergo-video.jpg",
+    "coverAlt": {
+      "de": "PaperGo-Themenübersicht mit hervorgehobener BAföG-Kachel auf mintgrünem Hintergrund.",
+      "en": "PaperGo topic overview with the student funding tile highlighted against a mint green background."
+    },
+    "description": {
+      "de": "Wie finde ich heraus, welche finanzielle Unterstützung für mich infrage kommt? In diesem animierten Konzeptvideo zeige ich, wie PaperGo die Orientierung zwischen BAföG, Kindergeld und weiteren Leistungen erleichtern soll.",
+      "en": "Which types of financial support might I qualify for? This animated concept video shows how PaperGo helps people explore options such as student funding and child benefits."
+    },
+    "role": { "de": "Motion Design mit KI", "en": "AI-assisted motion design" },
+    "video": { "type": "youtube", "id": "4l-76HKbInM", "poster": "assets/papergo-video.jpg" }
+  },
+  {
     "slug": "apex",
     "title": { "de": "APEX | KI-Werbespot", "en": "APEX | AI-Edited Spec Ad" },
     "categories": ["video", "ai"],
