@@ -507,5 +507,65 @@
     "height": 675,
     "hash": "225295b85cde",
     "variants": {}
+  },
+  "assets/filmplakat-422.webp": {
+    "width": 1920,
+    "height": 2400,
+    "hash": "266cb439d018",
+    "variants": {
+      "384": "assets/previews/266cb439d018-384.webp",
+      "800": "assets/previews/266cb439d018-800.webp",
+      "1200": "assets/previews/266cb439d018-1200.webp"
+    }
+  },
+  "assets/filmplakat-421.webp": {
+    "width": 1920,
+    "height": 2400,
+    "hash": "1be8c3fca5b4",
+    "variants": {
+      "384": "assets/previews/1be8c3fca5b4-384.webp",
+      "800": "assets/previews/1be8c3fca5b4-800.webp",
+      "1200": "assets/previews/1be8c3fca5b4-1200.webp"
+    }
+  },
+  "assets/filmplakat-420.webp": {
+    "width": 1920,
+    "height": 2400,
+    "hash": "ccb7424934ef",
+    "variants": {
+      "384": "assets/previews/ccb7424934ef-384.webp",
+      "800": "assets/previews/ccb7424934ef-800.webp",
+      "1200": "assets/previews/ccb7424934ef-1200.webp"
+    }
+  },
+  "assets/filmplakat-419.webp": {
+    "width": 1920,
+    "height": 2400,
+    "hash": "31039ccd51ea",
+    "variants": {
+      "384": "assets/previews/31039ccd51ea-384.webp",
+      "800": "assets/previews/31039ccd51ea-800.webp",
+      "1200": "assets/previews/31039ccd51ea-1200.webp"
+    }
+  },
+  "assets/filmplakat-418v2.webp": {
+    "width": 1920,
+    "height": 2400,
+    "hash": "e35f658cf97c",
+    "variants": {
+      "384": "assets/previews/e35f658cf97c-384.webp",
+      "800": "assets/previews/e35f658cf97c-800.webp",
+      "1200": "assets/previews/e35f658cf97c-1200.webp"
+    }
+  },
+  "assets/filmplakat-417.webp": {
+    "width": 1920,
+    "height": 2400,
+    "hash": "29ae2b9fc17f",
+    "variants": {
+      "384": "assets/previews/29ae2b9fc17f-384.webp",
+      "800": "assets/previews/29ae2b9fc17f-800.webp",
+      "1200": "assets/previews/29ae2b9fc17f-1200.webp"
+    }
   }
 }

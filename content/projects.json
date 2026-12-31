@@ -97,6 +97,94 @@
     "previewLabel": { "de": "Footage-Quelle auf Freelancer", "en": "Footage source on Freelancer" }
   },
   {
+    "slug": "konzept-filmplakate",
+    "title": {
+      "de": "Konzept-Filmplakate",
+      "en": "Film Poster Concepts"
+    },
+    "categories": [
+      "graphic"
+    ],
+    "order": 10.9,
+    "visible": true,
+    "cover": "assets/filmplakat-422.webp",
+    "coverAlt": {
+      "de": "Ein Spinnennetz über einem Gesicht und dem roten Filmtitel.",
+      "en": "A spiderweb across a face and the red film title."
+    },
+    "description": {
+      "de": "Sechs Plakate für fiktive Filme. Alle Motive habe ich in Adobe Photoshop ohne KI gestaltet.",
+      "en": "Six posters for fictional films. I designed every poster in Adobe Photoshop without AI."
+    },
+    "role": {
+      "de": "Konzeption, Bildkomposition und Typografie",
+      "en": "Concept, compositing and typography"
+    },
+    "approach": {
+      "de": "Wie viel verrät schon der Filmtitel über die Geschichte? Bei „Crawl“ zieht sich das Spinnennetz bis in die Buchstaben. Bei „Lost“ verschwinden Teile des Titels hinter verschneiten Gipfeln.",
+      "en": "How much of a story can the title tell? In Crawl, the spiderweb extends into the lettering. In Lost, parts of the title disappear behind snowy peaks."
+    },
+    "software": [
+      "Adobe Photoshop"
+    ],
+    "gallery": [
+      {
+        "src": "assets/filmplakat-422.webp",
+        "caption": "Crawl",
+        "alt": {
+          "de": "Ein Spinnennetz über einem Gesicht und dem roten Filmtitel.",
+          "en": "A spiderweb across a face and the red film title."
+        },
+        "fullSize": true
+      },
+      {
+        "src": "assets/filmplakat-421.webp",
+        "caption": "Rise of the Vikings",
+        "alt": {
+          "de": "Schwarz-Weiß-Porträt eines Kriegers mit Helm und Kettenhemd.",
+          "en": "Black-and-white portrait of a warrior in a helmet and chain mail."
+        },
+        "fullSize": true
+      },
+      {
+        "src": "assets/filmplakat-420.webp",
+        "caption": "Lost",
+        "alt": {
+          "de": "Ein Eisbär über einem Flugzeugwrack und einer roten Rauchfahne im Schnee.",
+          "en": "A polar bear above a plane wreck and a trail of red smoke in the snow."
+        },
+        "fullSize": true
+      },
+      {
+        "src": "assets/filmplakat-419.webp",
+        "caption": "Way 2 Top",
+        "alt": {
+          "de": "Ein Sprinter in Startposition unter goldener Schrift.",
+          "en": "A sprinter at the starting line beneath gold lettering."
+        },
+        "fullSize": true
+      },
+      {
+        "src": "assets/filmplakat-418v2.webp",
+        "caption": "Mars",
+        "alt": {
+          "de": "Ein Raumanzug im orangefarbenen Gegenlicht vor einer Wüstenlandschaft.",
+          "en": "An astronaut backlit in orange against a desert landscape."
+        },
+        "fullSize": true
+      },
+      {
+        "src": "assets/filmplakat-417.webp",
+        "caption": "Oscuro – When the Light Darkens",
+        "alt": {
+          "de": "Kristalle ragen aus einem schwarzen Schädel vor hellem Hintergrund.",
+          "en": "Crystals rise from a black skull against a pale background."
+        },
+        "fullSize": true
+      }
+    ]
+  },
+  {
     "slug": "photoshop-bildkompositionen",
     "title": {
       "de": "Photoshop-Bildkompositionen",

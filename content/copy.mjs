@@ -78,7 +78,7 @@ const en = {
   siteOperator: 'Website operator', controller: 'Data controller', playExternal: 'Consent and load external video', stop: 'Close external video',
   addressPending: 'Add postal address', emailPending: 'Add email address',
   watchLinkedIn: 'Watch on LinkedIn', watchOriginal: 'Open on provider site',
-  openModel: 'Open full-size diagram',
+  openModel: 'Open full-size image',
   categoryFilter: 'Project category',
   noProjects: 'There are currently no projects in this category.',
   personas: 'Personas',
