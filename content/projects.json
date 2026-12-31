@@ -62,6 +62,13 @@
       "en": "Which types of financial support might I qualify for? This animated concept video shows how PaperGo helps people explore options such as student funding and child benefits."
     },
     "role": { "de": "Motion Design mit KI", "en": "AI-assisted motion design" },
+    "software": ["Codex (GPT Astra 6.3)", "Premiere Pro"],
+    "approach": {
+      "de": "Das Video habe ich mit Codex (GPT Astra 6.3) und Premiere Pro erstellt. Das App-Konzept selbst ist ohne KI entstanden. Es ist als eigenes Projekt unter App Design zu finden.",
+      "en": "I created the video with Codex (GPT Astra 6.3) and Premiere Pro. The app concept itself was developed without AI and is featured separately under App Design."
+    },
+    "preview": "../papergo/?from=app-design",
+    "previewLabel": { "de": "Zum App-Konzept von PaperGo", "en": "Explore the PaperGo app concept" },
     "video": { "type": "youtube", "id": "4l-76HKbInM", "poster": "assets/papergo-video.jpg" }
   },
   {
@@ -485,8 +492,8 @@
     "visible": true,
     "placeholder": false,
     "description": {
-      "de": "PaperGo ist ein Design-Thinking-Projekt für ein App-Konzept, das bei der Orientierung rund um Anträge und finanzielle Unterstützung helfen soll.",
-      "en": "PaperGo is a design thinking project exploring an app that helps people navigate applications and financial support."
+      "de": "PaperGo soll dabei helfen, passende finanzielle Hilfen zu finden und Anträge vorzubereiten. Das App-Konzept entstand im Rahmen eines Design-Thinking-Projekts ohne KI.",
+      "en": "PaperGo aims to help people find financial support and prepare applications. The app concept was developed without AI as part of a design thinking project."
     },
     "approach": {
       "de": "Der Entwurf zeigt drei Ebenen: einen Einstieg über Suche und Themen, eine Übersicht finanzieller Hilfen und eine Detailansicht am Beispiel BAföG. Dort strukturieren Leitfragen und eine beispielhafte Checkliste den Inhalt.",
