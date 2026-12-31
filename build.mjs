@@ -88,7 +88,7 @@ for (const lang of languages) {
         '<span>' + t.appScreen + '</span>') + '</div></div>';
     const deferred = markup => `<template>${markup}</template><noscript>${markup}</noscript>`;
     const card = p => `
-      <article class="project" data-categories="${esc(p.categories.join(' '))}">
+      <article class="project"${p.categoryOnly ? " hidden data-category-only" : ""} data-categories="${esc(p.categories.join(' '))}">
         <a href="${href(urlFor(lang, 'projekte/' + p.slug + '/'))}">
           <div class="project-image ${p.categories.includes('app') ? 'app-image' : ''}">
             ${p.cover ? deferred(image(p.cover, p.coverAlt)) : p.categories.includes('app') ? phone(p) : ''}
@@ -135,8 +135,9 @@ for (const lang of languages) {
     let body;
     if (route.project) {
       const p = route.project;
-      const projectNav = ['all',...p.categories].map(key=>{
-        const group=projects.filter(item=>key==='all'||item.categories.includes(key));
+      const scopes = p.categoryOnly ? p.categories : ['all',...p.categories];
+      const projectNav = scopes.map(key=>{
+        const group=projects.filter(item=>key==='all' ? !item.categoryOnly : item.categories.includes(key));
         const index=group.indexOf(p);
         const nextLink=dir=>{
           const item=group[(index+dir+group.length)%group.length];
@@ -147,7 +148,7 @@ for (const lang of languages) {
             (thumb?'<img loading="lazy" src="'+href(thumb)+'" alt="">':'')+
             '<span><small>'+label+'</small>'+titleOf(item)+'</span></a>';
         };
-        return `<nav class="project-nav" data-scope="${anchors[key]}" ${key==='all'?'':'hidden'} aria-label="${t.work}">
+        return `<nav class="project-nav" data-scope="${anchors[key]}" ${key===scopes[0]?'':'hidden'} aria-label="${t.work}">
           ${group.length>2?nextLink(-1):''}
           <a class="overview" href="${home}#${anchors[key]}">${key==='all'?t.all:t.categories[key]}</a>
           ${group.length>1?nextLink(1):''}

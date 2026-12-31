@@ -53,7 +53,7 @@ if (work) {
   const mobile = matchMedia('(max-width:700px)');
   const reel = grid.parentElement;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  let items = cards;
+  let items = cards.filter(card=>!card.hidden);
   work.querySelector('.filters').hidden = buttons[0].hidden = false;
   grid.classList.add('carousel');
   const stride = () => items[0].offsetWidth + parseFloat(getComputedStyle(grid).columnGap);
@@ -102,7 +102,7 @@ if (work) {
     grid.classList.toggle('filtered',key !== 'all');
     cards.forEach(card=>{
       card.getAnimations().forEach(a=>a.cancel());
-      card.hidden = key !== 'all' && !card.dataset.categories.split(' ').includes(key);
+      card.hidden = key === 'all' ? card.hasAttribute('data-category-only') : !card.dataset.categories.split(' ').includes(key);
       card.querySelector('a').search=key==='all'?'':'?from='+anchor;
     });
     items = cards.filter(card=>!card.hidden);

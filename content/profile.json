@@ -7,8 +7,8 @@
   "address": "Langwiesenstraße 37, 70771 Leinfelden-Echterdingen, Deutschland",
   "siteUrl": "",
   "showreel": {
-    "type": "youtube",
-    "id": "GjBe8UdsBGc",
-    "poster": "assets/showreel-framed.webp"
+    "type": "local",
+    "src": "assets/vorstellung.mp4",
+    "poster": "assets/vorstellung.webp"
   }
 }

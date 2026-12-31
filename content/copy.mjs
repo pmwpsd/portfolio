@@ -30,7 +30,7 @@ const de = {
   imprint: 'Impressum', privacy: 'Datenschutzerklärung', back: 'Alle Arbeiten', skip: 'Zum Inhalt',
   fields: {year:'Jahr',client:'Auftraggeber',role:'Meine Rolle',software:'Software',brief:'Aufgabenstellung',approach:'Gestalterischer Ansatz',process:'Designprozess',outcome:'Ergebnis'},
   siteOperator: 'Anbieter dieser Website', controller: 'Verantwortlicher', playExternal: 'Einwilligen und externes Video laden', stop: 'Externes Video schließen',
-  showreel: 'Showreel', addressPending: 'Postanschrift ergänzen', emailPending: 'E-Mail-Adresse ergänzen',
+  showreel: 'Vorstellungsvideo', addressPending: 'Postanschrift ergänzen', emailPending: 'E-Mail-Adresse ergänzen',
   watchLinkedIn: 'Auf LinkedIn ansehen', watchOriginal: 'Beim Anbieter öffnen',
   openModel: 'Grafik in voller Größe öffnen',
   categoryFilter: 'Projektkategorie',
@@ -47,6 +47,7 @@ const de = {
 const en = {
   ...de,
   categories: { ...de.categories, digital: 'Web Design', ai: 'AI' },
+  showreel: 'Introduction video',
   nav: ['Work', 'About', 'Contact'],
   description: 'Portfolio of Pascal Wagner, a multidisciplinary media designer working across graphic design, motion design and digital products, based near Stuttgart.',
   heroRole: 'Media Design',

@@ -33,7 +33,7 @@
       .fromTo(letters,{xPercent:0,yPercent:0,rotation:0,opacity:1},
         {xPercent:i=>i*(wide?18:9),yPercent:i=>-35-(i%4)*19,rotation:i=>(i%3-1)*11,
         opacity:0,stagger:{amount:.055,from:'end'},duration:.45,ease:'none',immediateRender:false},0);
-    const reel=$('#showreel .external-video');
+    const reel=$('#showreel video, #showreel .external-video');
     gsap.fromTo(reel,{scale:wide?.56:.78,rotation:wide?-5:-2,clipPath:'inset(0 10% round 36px)'},
       {scale:1,rotation:0,clipPath:'inset(0 0% round 0px)',ease:'power2.out',
         scrollTrigger:scrub('#showreel','top 96%','top 22%')});

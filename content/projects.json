@@ -18,6 +18,18 @@
     "makingOf": { "type": "youtube", "id": "FHLuSux2QOc", "format": "portrait", "poster": "assets/noel-making.webp" }
   },
   {
+    "slug": "showreel",
+    "title": "Showreel | Pascal Wagner",
+    "categories": ["motion"],
+    "categoryOnly": true,
+    "order": 10.1,
+    "visible": true,
+    "cover": "assets/showreel-framed.webp",
+    "coverAlt": {"de":"Filmstreifen mit Ausschnitten aus meinen Projekten","en":"Filmstrip with excerpts from my projects"},
+    "description": {"de":"Mein Showreel verbindet Ausschnitte aus Motion Design, Grafikdesign und digitalen Anwendungen.","en":"My showreel brings together motion design, graphic design and digital products."},
+    "video": {"type":"youtube","id":"GjBe8UdsBGc","poster":"assets/showreel-framed.webp"}
+  },
+  {
     "slug": "thieme-showreel",
     "title": "Thieme Showreel",
     "categories": [
@@ -1164,8 +1176,8 @@
     "role": {"de": "Konzeption, Gestaltung und Umsetzung mit Codex", "en": "Concept, design and development with Codex"},
     "software": ["Codex", "GSAP", "ScrollTrigger", "GitHub Pages"],
     "approach": {
-      "de": "Auf dem dunklen Hintergrund setzen große Schrift und sandfarbene Akzente den Rahmen für die Projekte. Beim Scrollen lösen sich die Buchstaben im Banner voneinander und das Showreel rückt in den Vordergrund. Wer direkt zu den Arbeiten möchte, gelangt mit einem Klick zur Projektauswahl.",
-      "en": "Large type and sand-colored accents frame the work against a dark background. As visitors scroll, the letters in the banner drift apart and the showreel comes into focus. A shortcut takes visitors straight to the project selection."
+      "de": "Auf dem dunklen Hintergrund setzen große Schrift und sandfarbene Akzente den Rahmen für die Projekte. Beim Scrollen lösen sich die Buchstaben im Banner voneinander und das Vorstellungsvideo rückt in den Vordergrund. Wer direkt zu den Arbeiten möchte, gelangt mit einem Klick zur Projektauswahl.",
+      "en": "Large type and sand-colored accents frame the work against a dark background. As visitors scroll, the letters in the banner drift apart and the introduction video comes into focus. A shortcut takes visitors straight to the project selection."
     },
     "process": {
       "de": "In der Übersicht stehen immer zwei Projekte nebeneinander. Auf dem Smartphone wechselt die Ansicht nach der Kategorienwahl zu einer Liste. Für Bewerbungen kann ich direkt auf ein Fachgebiet verlinken. Wer eine Arbeit öffnet, kann innerhalb derselben Auswahl weiterblättern.",
