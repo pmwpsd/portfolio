@@ -8,7 +8,7 @@
   "siteUrl": "",
   "showreel": {
     "type": "local",
-    "src": "assets/vorstellung.mp4",
-    "poster": "assets/vorstellung.webp"
+    "src": "assets/vorstellung-en.mp4",
+    "poster": "assets/vorstellung-willkommen.webp"
   }
 }
